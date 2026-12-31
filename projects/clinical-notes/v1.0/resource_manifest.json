@@ -1,0 +1,130 @@
+{
+  "version": "v1.0",
+  "resources": [
+    {
+      "id": "TCM-CACM-52",
+      "type": "official_society_catalog",
+      "title": "52个中西医结合诊疗方案",
+      "version": "2023-05-31",
+      "entries": 52,
+      "active_clinical_entries": 5,
+      "rights_status": "public_reference_only",
+      "source_file": "tcm_resources/catalog_cacm52.json",
+      "full_text_packaged": false
+    },
+    {
+      "id": "TCM-NHC-2024",
+      "type": "public_official_document",
+      "title": "综合医院中医药工作指南（2024版）",
+      "version": "2024版",
+      "entries": 3,
+      "rights_status": "public_official_document",
+      "source_file": "tcm_resources/sources.json",
+      "full_text_packaged": false
+    },
+    {
+      "id": "TCM-WHO-ACU",
+      "type": "who_normative_guidance",
+      "title": "WHO benchmarks for the practice of acupuncture",
+      "version": "2020",
+      "rights_status": "CC-BY-NC-SA-3.0-IGO",
+      "entries": 1,
+      "source_file": "tcm_resources/sources.json",
+      "full_text_packaged": false
+    },
+    {
+      "id": "TCM-WHO-CPLBP",
+      "type": "who_guideline",
+      "title": "WHO guideline for non-surgical management of chronic primary low back pain in adults",
+      "version": "2023",
+      "rights_status": "CC-BY-NC-SA-3.0-IGO",
+      "entries": 1,
+      "source_file": "tcm_resources/sources.json",
+      "full_text_packaged": false
+    }
+  ],
+  "tcm_knowledge_base": {
+    "file": "tcm_resources/knowledge_base.json",
+    "entries": 12,
+    "source_documents": 9,
+    "categories": [
+      "tcm_pattern",
+      "integrated_care",
+      "non_drug_therapy",
+      "herbal_safety",
+      "tcm_rehab_nursing"
+    ]
+  },
+  "medical_resources": [
+    {
+      "id": "MED-NHC-RECORD-2010",
+      "type": "public_official_document",
+      "title": "病历书写基本规范",
+      "version": "2010版",
+      "rights_status": "public_official_document",
+      "source_file": "medical_resources/sources.json"
+    },
+    {
+      "id": "MED-CACM-GUIDELINES",
+      "type": "official_society_guidelines",
+      "title": "支气管哮喘、耐药肺结核、PCI术后心绞痛、萎缩性胃炎癌前病变、脑梗死相关指南",
+      "version": "2023-05-31",
+      "rights_status": "public_reference_only",
+      "source_file": "medical_resources/sources.json"
+    },
+    {
+      "id": "MED-WHO-CPLBP",
+      "type": "who_guideline",
+      "title": "WHO adult chronic primary low back pain guideline",
+      "version": "2023",
+      "rights_status": "CC-BY-NC-SA-3.0-IGO",
+      "source_file": "medical_resources/sources.json"
+    },
+    {
+      "id": "MED-CAP-2018",
+      "type": "clinical_practice_guideline_public_reference",
+      "title": "成人社区获得性肺炎基层诊疗指南（2018年）",
+      "version": "2018年指南，2019年刊出",
+      "rights_status": "public_reference_only",
+      "source_file": "medical_resources/sources.json",
+      "full_text_packaged": false
+    }
+  ],
+  "medical_knowledge_base": {
+    "file": "medical_resources/knowledge_base.json",
+    "entries": 11,
+    "source_documents": 9,
+    "categories": [
+      "documentation",
+      "diagnosis",
+      "management",
+      "treatment_safety",
+      "red_flag"
+    ],
+    "retrieval": "医疗同义词扩展 + 标题加权 + 字符 BM25"
+  },
+  "algorithm_resources": [
+    "本地字符 BM25 知识筛选器",
+    "数值、截止点、缺失语义和计划安全规则",
+    "高置信度直接标识符预检",
+    "声明级患者事实与知识跨度账本",
+    "核心/扩展提示词分离与哈希冻结",
+    "独立中西医协同适配引擎",
+    "否定与事实跨度一致性检查",
+    "诊断证据语义交集检查",
+    "临床问题矩阵",
+    "现代医学同义词映射"
+  ],
+  "description": "当前算法包不包含正式病例或原指南全文。现代医学主动知识11条、主动中医药知识12条；52个三学会方案只作为目录，不宣传为实际可检索知识。正式输出Schema保持不变。",
+  "runtime": {
+    "python": "3.11",
+    "third_party_runtime_dependencies": [],
+    "network_access": "only_configured_endpoint",
+    "authorization_header_sent": false,
+    "formal_entry": "python main.py",
+    "compatible_entry": "python main.py --input input.json --output output.json",
+    "input_file": "input.json",
+    "output_file": "output.json",
+    "run_log_file": "run_log.json"
+  }
+}

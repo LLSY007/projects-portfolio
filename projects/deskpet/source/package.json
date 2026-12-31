@@ -1,0 +1,15 @@
+{
+  "name": "five-pets",
+  "productName": "五个桌宠",
+  "version": "1.0.0",
+  "private": true,
+  "main": "app/main.js",
+  "description": "Five avatar desktop pets that crawl on the Windows desktop",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "37.10.3",
+    "sharp": "^0.34.3"
+  }
+}

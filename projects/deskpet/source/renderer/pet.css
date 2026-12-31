@@ -1,0 +1,182 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: default;
+}
+
+#pet {
+  position: absolute;
+  left: var(--pad-l, 20px);
+  bottom: var(--pad-b, 10px);
+  width: var(--base-w, 320px);
+  height: var(--base-h, 300px);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  transform-origin: 50% 100%;
+  --rot: 0deg;
+  --flip: 1;
+  --fig-scale: 0.72;
+  pointer-events: none;
+  overflow: visible;
+}
+
+#fig {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: calc(90% * var(--fig-scale));
+  object-fit: contain;
+  object-position: 50% 100%;
+  transform-origin: 50% 100%;
+  transform: rotate(var(--rot)) scaleX(var(--flip));
+  transition: transform 220ms ease-out;
+  pointer-events: auto;
+  cursor: grab;
+  -webkit-user-drag: none;
+}
+
+/* ---------- 贴边对齐：人真的贴着屏幕四边 ---------- */
+[data-edge="left"] #fig {
+  object-position: 0% 100%;
+}
+[data-edge="right"] #fig {
+  object-position: 100% 100%;
+}
+[data-edge="bottom"] #fig {
+  object-position: 50% 100%;
+}
+[data-edge="top"] #fig {
+  object-position: 50% 0%;
+  top: 0;
+  bottom: auto;
+}
+
+/* ---------- 待机 / 爬行：默认就是爬着（同一张爬行图，轻微起伏） ---------- */
+.pose-idle #fig {
+  animation: none;
+}
+@keyframes breathe {
+  0%, 100% { transform: rotate(var(--rot)) scaleX(var(--flip)) scale(1, 1); }
+  50% { transform: rotate(var(--rot)) scaleX(var(--flip)) scale(1.015, 1.022); }
+}
+
+/* ---------- 爬行：真实爬行姿态图，只做轻微起伏 ---------- */
+.pose-crawl #fig {
+  animation: none;
+}
+@keyframes crawlBob {
+  0%   { transform: rotate(var(--rot)) scaleX(var(--flip)) translateY(0) rotate(0deg); }
+  50%  { transform: rotate(var(--rot)) scaleX(var(--flip)) translateY(-4px) rotate(0.8deg); }
+  100% { transform: rotate(var(--rot)) scaleX(var(--flip)) translateY(0) rotate(0deg); }
+}
+
+/* ---------- 沿窗口边攀爬：正面朝用户，轻微上蹬 ---------- */
+.pose-climb #fig {
+  animation: none;
+}
+@keyframes clingUp {
+  0%, 100% { transform: rotate(var(--rot)) scaleX(var(--flip)) translateY(0); }
+  50% { transform: rotate(var(--rot)) scaleX(var(--flip)) translateY(-6px); }
+}
+
+/* ---------- 跪着认错：真实跪姿图，轻微前倾 ---------- */
+.pose-kneel #fig {
+  animation: sob 2.1s ease-in-out infinite;
+}
+@keyframes sob {
+  0%, 100% { transform: rotate(var(--rot)) scaleX(var(--flip)) rotate(1.4deg) translateY(2px); }
+  50% { transform: rotate(var(--rot)) scaleX(var(--flip)) rotate(2.6deg) translateY(5px); }
+}
+
+/* ---------- 打招呼 ---------- */
+.pose-greet #fig {
+  animation: greetSway 1.6s ease-in-out infinite;
+}
+@keyframes greetSway {
+  0%, 100% { transform: rotate(calc(var(--rot) + 2deg)) scaleX(var(--flip)); }
+  50% { transform: rotate(calc(var(--rot) - 2deg)) scaleX(var(--flip)) translateY(-3px); }
+}
+
+/* ---------- 原地休息：直接躺下 ---------- */
+.pose-rest #fig {
+  animation: lieRest 6.5s ease-in-out infinite;
+  top: 130px;
+  bottom: auto;
+  height: calc(70% * var(--fig-scale));
+  transform-origin: 50% 50%;
+}
+@keyframes lieRest {
+  0%, 100% { transform: rotate(calc(var(--rot) + 90deg)) scaleX(var(--flip)); }
+  50% { transform: rotate(calc(var(--rot) + 88deg)) scaleX(var(--flip)); }
+}
+
+/* ---------- 掉落 ---------- */
+.pose-fall #fig {
+  animation: tumble .9s ease-in-out infinite;
+}
+@keyframes tumble {
+  0%, 100% { transform: rotate(calc(var(--rot) - 4deg)) scaleX(var(--flip)); }
+  50% { transform: rotate(calc(var(--rot) + 6deg)) scaleX(var(--flip)); }
+}
+
+/* ---------- 被拖动 ---------- */
+.pose-drag #fig {
+  transform: rotate(9deg) scaleX(var(--flip)) scale(1.02);
+}
+
+/* ---------- 气泡 ---------- */
+.bubble {
+  position: absolute;
+  left: 50%;
+  top: 2px;
+  transform: translate(-50%, 6px) scale(.9);
+  max-width: 214px;
+  padding: 7px 12px;
+  border-radius: 14px;
+  background: #ffffff;
+  color: #1c1f24;
+  font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-size: 13px;
+  line-height: 1.3;
+  text-align: center;
+  white-space: nowrap;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .2);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 180ms ease, transform 220ms cubic-bezier(.34, 1.4, .6, 1);
+  z-index: 5;
+}
+.bubble.show {
+  opacity: 1;
+  transform: translate(-50%, 0) scale(1);
+}
+.bubble::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -5px;
+  width: 10px;
+  height: 10px;
+  margin-left: -5px;
+  background: #ffffff;
+  transform: rotate(45deg);
+  border-radius: 2px;
+}
+/* 贴屏幕顶边时气泡挂在脚下，箭头朝上 */
+.bubble.below::after {
+  bottom: auto;
+  top: -5px;
+}
+
+
+
+
+

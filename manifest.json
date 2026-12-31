@@ -1,0 +1,433 @@
+{
+  "edition": "public",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "9506e6a1a7a95374234dd2ef083c3242012d687bf1a04cc84c447c3a69a3e410"
+    },
+    {
+      "path": "projects/career-award/README.md",
+      "sha256": "70a410e150ae4bcf30aaec70bbcdf0d6335c6cc200ac080106e010ddef9f7030"
+    },
+    {
+      "path": "projects/chulongji/README.md",
+      "sha256": "840d13f941f344a8a1d6d0ee37c9e94e569e2a3108ede3a38d7aa695f197c088"
+    },
+    {
+      "path": "projects/clinical-notes/README.md",
+      "sha256": "0439db74e76b24dc879e5b3aa81be35849e2e28140adfcbac1c6b73426ac08c1"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/CITATIONS.md",
+      "sha256": "a4a9df56de0998f15306bbaf92209e364e215333f0889efbf24525db64d31103"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/DEVELOPMENT_STATUS.md",
+      "sha256": "c36523eeb1ff2d9a40b222550ea6b1474a24e7e10fd2a3a6b0764b3960188a55"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/README.md",
+      "sha256": "8c061ee0e9e5b42d4b056c4d2d3fb94d3b41394fdc4a1e6571de10dac86fdbe3"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/THIRD_PARTY_NOTES.md",
+      "sha256": "6d6dbe4a196416a3274b034b8d5567d870c7b832d19bea91ffb7c83bd0f0a747"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/claim_ledger.py",
+      "sha256": "676b041d6b605bbfeb1efc1ceba0e88d73cc0f53bb4e4239dadec7646a1acd45"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/clinical_problem_matrix.py",
+      "sha256": "056d037a332a5f387c7ed687ed95f34067c404d83d249a91ecd93dbecd1ad7df"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/docs/v1.0_验收报告.md",
+      "sha256": "9e982d9d62ef210514c44b80d8a6a6aa9533ce3c754b3ba8be78edc7e8ad00c7"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/docs/合规检查清单.md",
+      "sha256": "5f12ab25833a1b32699a08af5db71650e1a105c38089b7b92448628d9146113f"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/docs/技术架构与实验.md",
+      "sha256": "193ec858c1e572212889c85fb4972588f0a171d8621c57b0c26cd52c5363468c"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/docs/提交材料清单.md",
+      "sha256": "872ee2498b3c59dd9a96b15e18e673d1f08648e1bc38af9d90668dcbaa957497"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/docs/模型与数据声明.md",
+      "sha256": "9caa5fa606c688d505bc41e31ba70fea4c50c0f8144130a424cb6c34d0d3281e"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/docs/队长产品验收材料.md",
+      "sha256": "eda7cfc2c6375f85b9644baa219d866ac499e9a667cadf3881b200439e8e993b"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/docs/项目说明书_v1.0.md",
+      "sha256": "1977262cdfca85f41629d00a7c1d1f85cf0a82a918f011172f6679f1565c06b2"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/knowledge_retriever.py",
+      "sha256": "6e5b49767c158290457af158da441ac07384c1712430d38669d11643291a02b4"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/main.py",
+      "sha256": "2ff95ee4fe2437f54de33e6081324efe47de3b4c27504442b8f42bd9ac475a18"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/medical_knowledge.py",
+      "sha256": "78258b6ffae4262b1a84899d1b5bddaaab847eccf5d7edd68c23e15c8b663d0c"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/medical_resources/README.md",
+      "sha256": "365b69461135a7627934211975d8c51100c8dc3411889e05031c97e9e2f3b07d"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/medical_resources/knowledge_base.json",
+      "sha256": "e4ce843d02c104476e59e04991b85ff2997b896e305f411d9ef749d1ee4197a3"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/medical_resources/sources.json",
+      "sha256": "2ae3c4af61c6d18636346b9f0a2b19332d564d5e3fa2dcc7ea77f05bb5fa6284"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/medical_synonyms.json",
+      "sha256": "0e9832eb87eea173cc2040d53e8a3a59009d91a7816c4d4bd2940125bbd14a9b"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/privacy_guard.py",
+      "sha256": "51fbd0e4f19d06b86d709f9eab21783e573fe7948dae88d5b8afe081f2148c11"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/prompt_bundle.py",
+      "sha256": "af73e1a29e08663b1265cc2b93b80f1051b2fd6ad701fb84ac8be758c43ae171"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/prompts/PROMPT_MANIFEST.json",
+      "sha256": "7548ccc6d0182d43dc6878eca97415d78dd57b9ffa8c55844dfc5815516a9105"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/prompts/core/clinical_core_v1.md",
+      "sha256": "d6755ed809e9ab9e1f105e487b96ff025b102468b0c662b9290c88bf955ac983"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/prompts/extensions/README.md",
+      "sha256": "07b2bc2e847adea0679aa48f09f17bd8c2ddeacf937f987c41e598eb451a087b"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/requirements.txt",
+      "sha256": "f41674414a58e3dc2ac1bf8728e1cd879bf34b81306120384b35159c90c79078"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/requires.txt",
+      "sha256": "f41674414a58e3dc2ac1bf8728e1cd879bf34b81306120384b35159c90c79078"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/resource_manifest.json",
+      "sha256": "909c03bbc9c5ea928e9591475c14920abd71398b0223f47f7b4fc4022071be2d"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/semantic_guard.py",
+      "sha256": "1aa813d454fd9786eef40783d0e91ca24ab24dc965fad0e0747fec85d4c7f883"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/strict_generation.py",
+      "sha256": "e39bd4360f94b8fb7a7524959d387969f51792d6beda5e5ab0d7fe4bea3758a5"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/tcm_engine.py",
+      "sha256": "1dc014696ada7acb2ad1042bf043d84e0f6b532ccca7aa68056f1e05a1b542b7"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/tcm_resources/README.md",
+      "sha256": "d3857afaf80554349209f87d189e99aaa8f12ee0d5d7e89fa258d27072194adf"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/tcm_resources/catalog_cacm52.json",
+      "sha256": "276c4e3b8285254d3eb5bf8820ef6156a82843293b71fd20be78595d0e03352a"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/tcm_resources/knowledge_base.json",
+      "sha256": "6a1f4488c2fc7b1f5f4e61c34fd8d2c8f546bcbc6c6be280cf336fd4a4623fb8"
+    },
+    {
+      "path": "projects/clinical-notes/v1.0/tcm_resources/sources.json",
+      "sha256": "6bfef764823713f346eff632079fcfce92549ed8e202e76e7bba83237a05c723"
+    },
+    {
+      "path": "projects/clinical-notes/v1.1/技术架构.md",
+      "sha256": "34004da91d1d6921a28e0231103e91d39c118010b370301aed54f4c3af8c80b3"
+    },
+    {
+      "path": "projects/clinical-notes/图解式产品与技术导读.html",
+      "sha256": "0edac3d4afedca389aedf7747a1015410d5ed27767e951d92addba2018e96006"
+    },
+    {
+      "path": "projects/cognitive-interface/README.md",
+      "sha256": "94488db6cae014be1821112dc873c768cdc0e90af766e67a26de647a3ed0a10b"
+    },
+    {
+      "path": "projects/cognitive-interface/index.html",
+      "sha256": "5d90418fad1d7bcc403957fabfb13054b2abbf32d7a45315800daef2a27d3242"
+    },
+    {
+      "path": "projects/database-lab/README.md",
+      "sha256": "0ded96ce316c594839912ff17346d849689d9d87e5340efd759821398000a563"
+    },
+    {
+      "path": "projects/database-lab/互动课程.html",
+      "sha256": "ecf6d6a90bd92c7b64474d59d23a0d7a229c92692341140464e16ac6a05b0ea9"
+    },
+    {
+      "path": "projects/deskpet/README.md",
+      "sha256": "845a46a7ab4d2564dbf8aed7f1215d63e18cc2805d4aaea44da6e9ad3db10a27"
+    },
+    {
+      "path": "projects/deskpet/source/README.md",
+      "sha256": "a28fcc9cb1406b724d7356c791632e7f6051280896a0a964b83a47380c89fc7a"
+    },
+    {
+      "path": "projects/deskpet/source/app/main.js",
+      "sha256": "8dcae14c31d24058384ce1173849da54194f62b45f64bdc8a035d1f5feb0f251"
+    },
+    {
+      "path": "projects/deskpet/source/app/pets.json",
+      "sha256": "8366f0eff84c25547a7637ab3440cc3a45fcc3fe587da3d6554764a44b4ac8ba"
+    },
+    {
+      "path": "projects/deskpet/source/app/preload.js",
+      "sha256": "516ef5fa759f9a030168fb645e7afd005c622810c96edf4ffe0b2a9dc18cf69e"
+    },
+    {
+      "path": "projects/deskpet/source/app/win-env.ps1",
+      "sha256": "2ed6e7db0ae7653eb2f8d7b5f12a1a624b2d583c54f911c2ff827fc2df6e1c0d"
+    },
+    {
+      "path": "projects/deskpet/source/assets/figures/1-climb.png",
+      "sha256": "47cc421ecff7e8e7ea82e41e53bb9ed3941295336e13418c9a382b1fda9de161"
+    },
+    {
+      "path": "projects/deskpet/source/assets/figures/1-crawl.png",
+      "sha256": "26a63b6800eff95de9bed1982fbca761c37fa806cf0bdc640231cec0978194a1"
+    },
+    {
+      "path": "projects/deskpet/source/assets/figures/1-kneel.png",
+      "sha256": "6ae890e695f8b75e172385c78209e818614045384c87a2837ff83ee709469783"
+    },
+    {
+      "path": "projects/deskpet/source/assets/figures/1-stand.png",
+      "sha256": "cfaf11989244487c4f3c51892ef358ca836489d435dfbbd3aebab19e4c929a10"
+    },
+    {
+      "path": "projects/deskpet/source/assets/figures/2-climb.png",
+      "sha256": "5275351c7094e1146d2aad3360a2d788b724a7441ecb9ddf0e701c1dd5bb614e"
+    },
+    {
+      "path": "projects/deskpet/source/assets/figures/2-crawl.png",
+      "sha256": "e05fc7cc336e0ae3be4662ceb65bf9d3658415a2acfe7ccb974e355f474a6935"
+    },
+    {
+      "path": "projects/deskpet/source/assets/figures/2-kneel.png",
+      "sha256": "c531e00e5bb576f1569a1a1158d312b63d8e7cbcb0e43d7deeafc025209cc185"
+    },
+    {
+      "path": "projects/deskpet/source/assets/figures/2-stand.png",
+      "sha256": "4edce904707a4fe1d8d5df315820c2e4b18172d9ab0c5a6cccdd725dc043bcf3"
+    },
+    {
+      "path": "projects/deskpet/source/assets/figures/3-climb.png",
+      "sha256": "ab9611a287bdb4535f865fdbad12f8ef2856ea3a118e8fe577bcf3fa9af5d548"
+    },
+    {
+      "path": "projects/deskpet/source/assets/figures/3-crawl.png",
+      "sha256": "ff96e21732d20f69c40d82a5cae47cbba4e685acf327d465b95e4868183b1fdb"
+    },
+    {
+      "path": "projects/deskpet/source/assets/figures/3-kneel.png",
+      "sha256": "5c554dd5f33d5e8d38b9595d91d3a705e4d133ceba1a12e9d4b4dc758515ad31"
+    },
+    {
+      "path": "projects/deskpet/source/assets/figures/3-stand.png",
+      "sha256": "72d7ee82798f23ef5ac9922cb0e10ef5d53e128cf39c9f8c3e121dbe71c81718"
+    },
+    {
+      "path": "projects/deskpet/source/assets/figures/4-climb.png",
+      "sha256": "64c5f944647b2fa7b03373879fc136fc92007b6a32f7dbcb81fa5d31b794ba77"
+    },
+    {
+      "path": "projects/deskpet/source/assets/figures/4-crawl.png",
+      "sha256": "50aac488c6f4538e6ac4f0b7cdaaed8886aedf64ea1e5e11705e63a3c8333c2f"
+    },
+    {
+      "path": "projects/deskpet/source/assets/figures/4-kneel.png",
+      "sha256": "b7aa5de320681c2217fa8710553bdc0807c8ca8652c1cce9928865aa42b79f34"
+    },
+    {
+      "path": "projects/deskpet/source/assets/figures/4-stand.png",
+      "sha256": "b2dbc7f06830caaa492f6d1bb779df82a6931426448568fa804d8bbf21ed2dd7"
+    },
+    {
+      "path": "projects/deskpet/source/assets/figures/5-climb.png",
+      "sha256": "cb7d9d93e6edc91e1ba821fb46bace213c4d3b8be49b7d0eaa9e038a53769fa5"
+    },
+    {
+      "path": "projects/deskpet/source/assets/figures/5-crawl.png",
+      "sha256": "c7c018ce8cf59dd015ce86045d034157ac310794d984503b57c2668d336869a9"
+    },
+    {
+      "path": "projects/deskpet/source/assets/figures/5-kneel.png",
+      "sha256": "a0165554601c51f173ca7cd9d84e831aef5179c62684acb7acef4272301d69b3"
+    },
+    {
+      "path": "projects/deskpet/source/assets/figures/5-stand.png",
+      "sha256": "3b668e8eb4a911b9ad466a4517e3c02d25c7a56d80125ef0b828813c8c58f474"
+    },
+    {
+      "path": "projects/deskpet/source/assets/icons/tray.png",
+      "sha256": "cfaf11989244487c4f3c51892ef358ca836489d435dfbbd3aebab19e4c929a10"
+    },
+    {
+      "path": "projects/deskpet/source/package-lock.json",
+      "sha256": "4147dd8caa849751822e2f56d90a356f103107d67b9135fcdc25ef38a83a5a0a"
+    },
+    {
+      "path": "projects/deskpet/source/package.json",
+      "sha256": "1edbc2fce54cb87a231cf2a9a34ab69cea33bdd2063bc0bbada09b2354f4dae2"
+    },
+    {
+      "path": "projects/deskpet/source/renderer/bubble.html",
+      "sha256": "e3115c9707fd0fce5bcb4931624b200db3f15b688c57bc44b898beed682e5670"
+    },
+    {
+      "path": "projects/deskpet/source/renderer/bubble.js",
+      "sha256": "82758dfa935acfa5bc9b8fe84e500ce5b7bcad6a7217907aaacc545faf691510"
+    },
+    {
+      "path": "projects/deskpet/source/renderer/index.html",
+      "sha256": "7ee98fc76dc20231aca5bdf75ad6db2ebd3b37cd92949365393391359021f97e"
+    },
+    {
+      "path": "projects/deskpet/source/renderer/pet.css",
+      "sha256": "f6c5baea57bef5a023bc355eba7f2d49a89fa2b00349b8944606779681792a51"
+    },
+    {
+      "path": "projects/deskpet/source/renderer/pet.html",
+      "sha256": "bcc0facef2f6d8cfd70b4d050594e9b6f0cbd80658ef57a9f019ea8e6b71044d"
+    },
+    {
+      "path": "projects/deskpet/source/renderer/pet.js",
+      "sha256": "e735b666d040e9c3eb5839160855fff3542cd1593b16c4a500405f50be9551d1"
+    },
+    {
+      "path": "projects/director-research/DOC-20261201-v1.md",
+      "sha256": "f3aae491125950573241d8ae543f28d2dbfa6ec0509aacc208bb29aa75d2022d"
+    },
+    {
+      "path": "projects/director-research/DOC-20261202-v1.md",
+      "sha256": "5156651e5f75333ec91ea679654f2167917493076e35081b24e117549fd2a176"
+    },
+    {
+      "path": "projects/director-research/DOC-20261203-v1.md",
+      "sha256": "0400ac36c595c2c4d2bd98905afed03e7a6444a09d59ab675b668578281236c6"
+    },
+    {
+      "path": "projects/director-research/DOC-20261204-v1.md",
+      "sha256": "8950c49dfbacd85a4bb421ed7f1570695aae143933baab9df14a2e94df8d1cee"
+    },
+    {
+      "path": "projects/director-research/DOC-20261205-v1.md",
+      "sha256": "35c9178ea868f76140126dd9daf4cc84bd5a10969c426d73f63b4031cedc339a"
+    },
+    {
+      "path": "projects/director-research/DOC-20261206-v1.md",
+      "sha256": "af4e94abc4f602d5a451468abcb812f03059fc515ebe9775746866209c9b7437"
+    },
+    {
+      "path": "projects/director-research/README.md",
+      "sha256": "baeae04376c41d1f35ab79efba5993f0036c830a303ca227d11eaa7bf493ad2d"
+    },
+    {
+      "path": "projects/film-tests/README.md",
+      "sha256": "f53192438d28bd2e1dab7fac0b11a29b38cbbdf4bc84498da563972f8786acfe"
+    },
+    {
+      "path": "projects/learning-study/README.md",
+      "sha256": "3d335b7d1c7ab672de3eb9c02d2e3b44686e74eee46d289276ab8834b17dc298"
+    },
+    {
+      "path": "projects/learning-study/四项学习理论_图解.html",
+      "sha256": "5215b72fd54edc079001abfca2535a4dabe3575b5534a4aea847bf06903f1d1f"
+    },
+    {
+      "path": "projects/learning-study/试点执行与评价说明.txt",
+      "sha256": "e2270c0e1a0421f8ea2a97135a63853555bd07ab410eda3acbb4b2f8708ff28d"
+    },
+    {
+      "path": "projects/learning-study/试点材料/01_练习_三级递减提示_学生题册.txt",
+      "sha256": "3a604cd13664f672fd0a1365331286b2a59c9cee2d81e54b432654c30fb26860"
+    },
+    {
+      "path": "projects/learning-study/试点材料/02_前测A_学生题册.txt",
+      "sha256": "541868502b120357dfb0ee641894d918500c8445668ef2074a721c9525edb331"
+    },
+    {
+      "path": "projects/learning-study/试点材料/03_即时后测B_学生题册.txt",
+      "sha256": "04304a070c9e2ff5a4932139c13904c14b6f3074d12b24ccf36a4ecedb976213"
+    },
+    {
+      "path": "projects/learning-study/试点材料/04_延迟后测C_学生题册.txt",
+      "sha256": "966268ca8c16bb853e4d485a709bc9f4c7a593d8e36955fa75978942a5554041"
+    },
+    {
+      "path": "projects/personal-ai-system/README.md",
+      "sha256": "20b0648d32a7ad1d3f8df439006f08e90ea0f060e7ee7f596d328e59d151838e"
+    },
+    {
+      "path": "projects/rise-higher/README.md",
+      "sha256": "ee4c13b7f3b30b519f4000c1e83d4e709fb810e13cfa283059a9c78b934ce44a"
+    },
+    {
+      "path": "projects/rise-higher/高一点_V1.3_63镜运镜复核表.csv",
+      "sha256": "e92ade1462c33f08a97a1b57846110c29639782df5a816b9368dd117e55b7848"
+    },
+    {
+      "path": "projects/rise-higher/高一点_V1.3_专项测试回执及生产规则.md",
+      "sha256": "9df83160069be1710522603f74f50bf95e054cefb0619c6af049aa6fe3610e60"
+    },
+    {
+      "path": "projects/rise-higher/高一点_V1.3_变更说明.md",
+      "sha256": "613e7a1f1a00d96067f65f1d3be246cda0fa4c2c372c9f9456c2e0170a5e58ef"
+    },
+    {
+      "path": "projects/rise-higher/高一点_项目总纲_2026-12-01.md",
+      "sha256": "9a4bcdbb7597914de6be55be7f74ac40af623c52cf42bd312b42872023947c19"
+    },
+    {
+      "path": "projects/river-ink/README.md",
+      "sha256": "7037dddc9db8be6cce99791d7377b1f4c7cf50f12c37437d4f2792b412d1b4ec"
+    },
+    {
+      "path": "projects/river-ink/六格水墨分镜.png",
+      "sha256": "b01af878fa581ac2d008b89342204c48473ff1cfa6ddd77f0955e13ed3690e20"
+    },
+    {
+      "path": "projects/river-ink/水墨分镜设计稿.png",
+      "sha256": "bf3eb305983b807439ce5741e377fa034304e3b9eb5fc650f4f0a3438f3eb1cf"
+    },
+    {
+      "path": "projects/same-window/README.md",
+      "sha256": "80d6eadfba732f92eeb03a09d0351b1258249d05ff16669c6fe688c462a973ca"
+    },
+    {
+      "path": "projects/snow-ridge/README.md",
+      "sha256": "f4b0ba3fc9f9964ce67683dfe16b94609cc47d97181d965a71dbbbbb53debae3"
+    },
+    {
+      "path": "projects/snow-ridge/分镜参考.png",
+      "sha256": "6457fec803755e0f1fd0d121fad29dd5f2c60cfc62ac9d54043afd59cd0480d1"
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><meta name="description" content="大学信息技术第6讲：数据处理与数据库，七节完整离线互动课程。"><title>大学信息技术 · 第6讲 · 数据处理与数据库</title><style>
+:root{--ink:#203436;--muted:#607170;--green:#145d52;--deep:#123e39;--paper:#fbfaf6;--line:#dce3dc;--gold:#bd772c;--light:#edf5ef;--red:#9b3f32}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:32px}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.9 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}a{color:var(--green);text-underline-offset:4px}button,input,select{font:inherit}button,select{max-width:100%}button{border:1px solid var(--green);background:var(--green);color:white;border-radius:6px;padding:9px 18px;cursor:pointer;font-size:15px;line-height:1.5}button:hover{filter:brightness(.93)}button.secondary{background:transparent;color:var(--green)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #cf8c3e;outline-offset:4px}button:disabled{opacity:.5;cursor:default}.skip{position:absolute;top:-100px;left:15px;z-index:20}.skip:focus{top:15px;background:white;padding:10px}.shell{max-width:1450px;margin:auto;display:grid;grid-template-columns:265px minmax(0,1fr)}.sidebar{height:100vh;position:sticky;top:0;padding:32px 24px;overflow:auto;border-right:1px solid var(--line);background:#f3f4ed}.brand{font-size:12px;letter-spacing:2px;color:var(--green);font-weight:700}.sidebar h2{font-size:23px;margin:12px 0 20px;font-family:"Songti SC",serif}.sidebar nav a{display:flex;gap:12px;text-decoration:none;padding:10px 5px;border-bottom:1px solid var(--line);font-size:14px;line-height:1.55}.sidebar nav a:hover,.sidebar nav a.active{color:var(--deep);background:#e3ebe2}.num{font:14px/1.7 ui-monospace,monospace;color:var(--gold)}.nav-state{margin-left:auto;color:var(--green)}.progress-box{margin-top:27px;font-size:13px;line-height:1.7}.progress-box p{margin:9px 0}progress{width:100%;height:8px;accent-color:var(--green)}.score{font-size:23px;color:var(--green);font-weight:700}.sidebar button{font-size:12px;padding:7px 9px;margin-top:10px}.sidebar small{font-size:11px;display:block;color:var(--muted);margin-top:12px}main{min-width:0;padding:52px 64px 70px}.eyebrow{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);font-weight:700}.hero{padding:22px 0 48px;border-bottom:2px solid var(--deep)}h1{font-size:clamp(33px,4.3vw,60px);line-height:1.3;letter-spacing:-1px;margin:19px 0 24px;font-family:"Songti SC","STSong",serif;font-weight:700}.lead{font-size:19px;color:var(--muted);max-width:660px}.hero-stats{display:flex;gap:36px;margin-top:32px}.hero-stats b{font:32px/1.3 Georgia,serif;display:block;color:var(--green)}.hero-stats span{font-size:13px;color:var(--muted)}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.hero-actions a{border:1px solid var(--green);border-radius:6px;padding:8px 18px;text-decoration:none;font-size:15px}.intro{padding:30px 0 12px;font-size:15px}.intro details{font-size:14px}.chapter{padding-top:52px;margin-top:10px;border-top:1px solid var(--line);scroll-margin-top:20px}.chapter-head{padding-bottom:22px;margin-bottom:25px;border-bottom:1px solid var(--line)}.chapter-kicker{color:var(--gold);font:14px ui-monospace,monospace;letter-spacing:2px}h2{font-size:30px;line-height:1.45;margin:12px 0;font-family:"Songti SC",serif}h3{font-size:21px;line-height:1.6;margin:35px 0 14px;color:var(--deep)}h4{margin:22px 0 8px}p{margin:14px 0}li{margin:8px 0}ul,ol{padding-left:25px}.subtitle{color:var(--muted);margin:0;font-size:15px}.note,.exam{padding:20px 24px;margin:26px 0;background:var(--light);border-left:3px solid var(--green);border-radius:0 7px 7px 0;font-size:15px}.exam{background:#fbf1df;border-color:var(--gold)}.note p,.exam p{margin:7px 0 0}.table-wrap{overflow-x:auto;max-width:100%;margin:24px 0;border:1px solid var(--line);border-radius:7px}table{border-collapse:collapse;min-width:100%;font-size:14px;line-height:1.75;text-align:left}caption{text-align:left;padding:12px 15px;color:var(--muted);font-size:13px;border-bottom:1px solid var(--line)}th,td{padding:12px 15px;vertical-align:top;border-bottom:1px solid var(--line);min-width:85px}th{background:#e9f0e9;color:var(--deep);font-weight:600}tr:last-child td{border-bottom:0}tbody tr:nth-child(even){background:#f5f6f0}pre{background:#173b38;color:#ecf6ec;padding:22px;border-radius:7px;overflow-x:auto;font:14px/1.8 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;tab-size:2}code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em}p code,li code{background:#eaf0e8;padding:2px 5px;border-radius:4px}figure{margin:27px 0;padding:24px 16px;background:#f2f5ef;border:1px solid var(--line);border-radius:7px;text-align:center}figure svg{display:block;width:100%;max-width:720px;height:auto;margin:auto;color:var(--ink)}figcaption{font-size:13px;line-height:1.7;color:var(--muted);margin-top:15px}.flow{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px}.flow span{font-size:13px;line-height:1.8;padding:14px;background:white;border:1px solid var(--line);border-radius:4px}.flow b{font-size:15px}.flow i{color:var(--gold);font-style:normal}.flow figcaption{flex-basis:100%}details{background:#f0f3ed;border:1px solid var(--line);border-radius:6px;padding:14px 18px;margin:20px 0}summary{font-weight:600;cursor:pointer;line-height:1.7}.lab{background:#eef5ef;border:1px solid #bdd3c6;border-radius:9px;padding:25px;margin:25px 0}.lab label{font-size:14px;font-weight:600;display:block;margin:10px 0}.lab select{padding:9px;border:1px solid #9fbaab;border-radius:5px;background:white;width:100%;font-size:15px}.lab input[type=range]{width:100%;accent-color:var(--green)}.lab .table-wrap{background:white}.lab p{font-size:14px}.quiz{border:1px solid #bed2c5;border-radius:9px;padding:28px;margin:36px 0;background:white}.quiz h3{margin-top:0}.quiz fieldset{padding:20px 0;border:0;border-bottom:1px solid var(--line);min-width:0}.quiz legend{font-weight:600;font-size:16px;padding-top:15px;width:100%}.option{display:flex;align-items:flex-start;gap:10px;border:1px solid var(--line);border-radius:5px;padding:9px 12px;margin:8px 0;font-size:14px;cursor:pointer;line-height:1.7}.option:has(input:checked){border-color:var(--green);background:#edf5ed}.option input{margin-top:6px;flex-shrink:0;accent-color:var(--green);width:16px;height:16px}.feedback{font-size:14px;border-left:3px solid var(--green);background:#f0f6ef;padding:13px 16px;margin-top:14px}.feedback.wrong{border-color:var(--red);background:#fff0e9}.feedback strong{display:block}.quiz-tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:23px}.result{font-size:15px;font-weight:600}.finish{display:flex;justify-content:space-between;align-items:center;gap:14px;border-top:1px solid var(--line);padding:22px 0;font-size:14px}.finish a{text-decoration:none}.endmatter{margin-top:50px;border-top:2px solid var(--deep);padding-top:25px}.endmatter h3{margin-top:26px}.footer{font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:25px;margin-top:40px}[hidden]{display:none!important}.nojs{background:#fff0d1;padding:15px}.status-save{line-height:1.6}
+@media(max-width:1100px){main{padding:36px 35px}.shell{grid-template-columns:230px minmax(0,1fr)}.sidebar{padding:25px 17px}}
+@media(max-width:760px){body{font-size:16px}.shell{display:block}.sidebar{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:20px}.sidebar h2{margin:6px 0 13px;font-size:20px}.sidebar nav{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.sidebar nav a{font-size:12px;padding:8px 3px}.sidebar .progress-box{margin-top:17px;display:grid;grid-template-columns:1fr 1fr;gap:0 20px}.sidebar .progress-box progress{grid-column:1/-1}.sidebar small{max-width:480px}.sidebar button{margin:0}main{padding:24px 20px 45px}.hero{padding:15px 0 30px}.hero-stats{gap:25px}.hero-stats b{font-size:28px}.lead{font-size:17px}.chapter{padding-top:35px}h2{font-size:27px}h3{font-size:20px}.quiz,.lab{padding:19px 15px}.note,.exam{padding:17px}.finish{align-items:flex-start;flex-direction:column}figure{padding:15px 6px}th,td{padding:10px 12px}.flow span{flex:1 1 40%}.flow i{display:none}.quiz legend{font-size:15px}.hero-actions a{padding:8px 13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body{background:white;color:black;font:11pt/1.6 serif}.shell{display:block}.sidebar,.hero-actions,.quiz-tools,.finish,.lab button,.lab select,.lab input,.skip,.no-print{display:none!important}main{padding:0}.hero{padding:0 0 20px}h1{font-size:30pt}.chapter{break-before:page;margin:0;padding:0;border:0}.chapter h3{break-after:avoid}figure,pre,.note,.exam,fieldset{break-inside:avoid}pre{white-space:pre-wrap;background:#eee;color:black}details{background:white}.table-wrap{overflow:visible}table{font-size:9pt}thead{display:table-header-group}a{color:black}figure svg{max-width:500px}.quiz{padding:12px}.option{padding:3px 8px}.endmatter{break-before:page}}
+</style></head><body><a class="skip" href="#main">跳到课程正文</a><div class="shell"><aside class="sidebar"><div class="brand">UNIVERSITY · IT COURSE</div><h2>第6讲 / 学习目录</h2><nav aria-label="章节导航"><a href="#ch1" data-nav="1"><span class="num">01</span><span>数据库技术基础</span><span class="nav-state" id="navState1"></span></a><a href="#ch2" data-nav="2"><span class="num">02</span><span>数据库技术的发展</span><span class="nav-state" id="navState2"></span></a><a href="#ch3" data-nav="3"><span class="num">03</span><span>数据模型的三个层次</span><span class="nav-state" id="navState3"></span></a><a href="#ch4" data-nav="4"><span class="num">04</span><span>关系模型与完整性约束</span><span class="nav-state" id="navState4"></span></a><a href="#ch5" data-nav="5"><span class="num">05</span><span>基本关系运算</span><span class="nav-state" id="navState5"></span></a><a href="#ch6" data-nav="6"><span class="num">06</span><span>数据库设计</span><span class="nav-state" id="navState6"></span></a><a href="#ch7" data-nav="7"><span class="num">07</span><span>SQL与Access应用</span><span class="nav-state" id="navState7"></span></a><a href="#review"><span class="num">↳</span>整讲回顾与综合练习</a></nav><div class="progress-box"><p id="progressText">已学完 0 / 7 节</p><p>总分 <span class="score" id="totalScore">0</span> / 35</p><progress id="progress" value="0" max="7" aria-label="章节完成进度"></progress><p id="answeredText">已提交 0 / 7 节测试</p><button type="button" class="secondary" id="reset">重置学习记录</button></div><small class="status-save" id="saveStatus">记录仅保存到当前浏览器；分享HTML不会带上个人进度。</small></aside><main id="main"><header class="hero"><div class="eyebrow">大学信息技术 · 第6讲 / INTERACTIVE EDITION</div><h1>数据处理<br>与数据库</h1><p class="lead">从一条学生记录出发，理解数据如何组织、关联、查询，并把它变成一个可用的选课数据库。</p><div class="hero-stats"><div><b>07</b><span>完整知识章节</span></div><div><b>35</b><span>评分练习与解析</span></div><div><b>13</b><span>可切换演示场景</span></div></div><div class="hero-actions"><a href="#ch1">开始学习 ↓</a><a href="#ch5">进入关系运算实验</a><button type="button" class="secondary" id="print">打印 / 存为PDF</button></div></header><noscript><p class="nojs">浏览器未启用JavaScript。正文、图表与综合练习可阅读；互动评分、演示和进度需启用JavaScript。</p></noscript><section class="intro"><p><strong>学习路线：</strong>为什么需要数据库 → 如何抽象现实 → 如何组织关系 → 如何运算 → 如何设计 → 如何用SQL与Access实现。每节按“问题背景—定义—图示—案例—辨析—考试重点—测试”展开。可分次学习，完成正文后自行标记学完，再提交测试检查理解。</p><details><summary>关于本讲的整理范围与离线使用</summary><p>本讲按原对话确定的七节框架整理。可读取的原记录包含第三、四节详细讲解，已保留并补齐缺失的示例与测试；第一、二节依据原目录与同一教学方式补全，第五至七节为后续扩展。它是一份课程整理稿，并非未提供的原PPT逐字复刻。</p><p>将本HTML文件保存到本地，用现代浏览器打开即可离线阅读与互动；不依赖外部字体、图片或脚本。参考资料链接仅供联网延伸阅读。进度通常保存在当前浏览器，同一文件在不同浏览器或路径下可能使用不同记录；浏览器禁止本地存储时，本次会话仍可正常学习和评分。</p><p>测试每题1分，共35分；按各节最近一次提交计算。未作答按0分计，并显示解析。修改选项后需要重新提交该节，不会重复累加分数。学习完成标记与测验成绩分别记录。</p></details></section><article class="chapter" id="ch1" aria-labelledby="title1"><header class="chapter-head"><div class="chapter-kicker">CHAPTER 01</div><h2 id="title1">数据库技术基础</h2><p class="subtitle">四个基本概念，从数据到数据库系统</p></header>
+<h3>一、为什么要用数据库？</h3><p>开学时，教务处保存学籍，教师保存成绩，学生处保存奖学金名单。如果每个部门各做一份电子表格，同一名学生的姓名、专业就会被反复录入。张三转专业后，有的表更新了，有的没有更新；不同部门再按“专业”统计时，结果就可能互相矛盾。</p><p>这不是表格“不能存数据”，而是数据量增大、多人共享、关联查询和一致性管理的要求超出了零散文件容易管理的范围。数据库技术通过统一的数据组织与管理机制，让数据成为可以长期使用、共同维护的资源。</p>
+<h3>二、四个基本概念</h3><div class="table-wrap"><table><thead><tr><th scope="col">概念</th><th scope="col">定义</th><th scope="col">学生选课系统中的对应物</th></tr></thead><tbody><tr><td>数据 Data</td><td>描述事物的符号记录，是信息的载体；可表现为数字、文字、图像、声音等</td><td>001、张三、C01、92</td></tr><tr><td>数据库 DB</td><td>长期存储在计算机内、有组织、可共享的相关数据集合</td><td>学生、课程、选课等相互关联的数据</td></tr><tr><td>数据库管理系统 DBMS</td><td>管理数据库的软件系统，提供定义、操纵、控制、维护等功能</td><td>Access、MySQL、PostgreSQL 等管理软件</td></tr><tr><td>数据库系统 DBS</td><td>由数据库及其管理与应用环境构成的系统；常包括DB、DBMS、应用、人员与软硬件环境</td><td>选课数据＋管理软件＋选课应用＋管理员与用户＋设备</td></tr></tbody></table></div>
+<p><strong>数据必须结合语义才能传递信息。</strong>单独一个“92”只是符号；当我们知道它是“张三在高等数学中的成绩”，它才表达确定的业务含义。数据处理是对数据进行采集、整理、存储、检索、计算与输出等活动，以获得有用信息。</p>
+<figure class="flow"><span>现实业务<br><b>学生选课</b></span><i>→</i><span>数据记录<br><b>001 · C01 · 92</b></span><i>→</i><span>组织与处理<br><b>数据库＋DBMS</b></span><i>→</i><span>有用信息<br><b>成绩单与统计</b></span><figcaption>图1　数据处理将记录转化为可以理解和使用的结果。</figcaption></figure>
+<h3>三、DBMS究竟做什么？</h3><p><strong>数据定义：</strong>规定有哪些表、字段、数据类型和约束。例如定义学号为文本、成绩为数值。<strong>数据操纵：</strong>查询、新增、修改、删除记录。<strong>数据控制：</strong>管理访问权限、完整性、并发访问等。<strong>运行维护：</strong>支持备份恢复、监测和性能管理；具体能力随系统而异。</p><p>假设两名工作人员同时修改一条成绩，DBMS需要协调并发操作，避免相互覆盖。若写入过程中突然断电，恢复机制应尽可能使数据回到一致状态。数据库管理的核心不只是“把表放进文件”，还包括保障共享数据的正确与可靠。</p>
+<h3>四、用图书馆比喻四个概念</h3><p>一本书的书名、作者、编号相当于数据；按规则组织起来的馆藏记录相当于数据库；负责登记、检索、借还管理的软件相当于DBMS；连同读者、管理员、设备和应用一起构成完整运行环境，才相当于数据库系统。这个类比帮助区分“被管理的内容”和“管理内容的软件”。</p>
+<aside class="note"><strong>概念辨析 · DB ≠ DBMS ≠ DBS</strong><p>DB是数据集合，DBMS是管理软件，DBS是完整系统。不能把“学生数据库”与“Access软件”当成同一个概念。数据库也不必只是一个物理文件；它在逻辑上组织数据。</p></aside>
+<h3>五、数据库技术的主要特点</h3><ul><li><strong>整体结构化：</strong>描述整个应用范围内的数据及其联系，而非只考虑某个程序的局部文件。</li><li><strong>共享与可控冗余：</strong>多个应用复用数据，减少不必要重复，但实际系统可能为性能保留经过管理的冗余。</li><li><strong>数据独立性：</strong>数据结构或存储细节改变时，尽可能减少对应用程序的影响。</li><li><strong>统一控制：</strong>安全性保护谁能做什么；完整性约束数据是否合规；恢复机制应对故障。</li></ul>
+<aside class="exam"><strong>考试重点</strong><p>牢记四个概念的包含与职责关系；会区分“数据”和“信息”；能用一个具体例子说明共享、冗余、一致性和安全性。安全性解决访问权限问题，完整性解决数据正确性与一致性问题。</p></aside><section class="quiz" aria-labelledby="quizTitle1"><h3 id="quizTitle1">第1节 · 互动测试</h3><p class="subtitle">5道单选题，每题1分。提交后查看逐题解析，可修改后重答。</p><form data-quiz="1" id="quiz1"><fieldset><legend>1. 下列哪一项是数据库管理系统DBMS？</legend><label class="option"><input type="radio" name="q1_0" value="0"><span>A. 学生表中的92分</span></label><label class="option"><input type="radio" name="q1_0" value="1"><span>B. 学生、课程、选课数据集合</span></label><label class="option"><input type="radio" name="q1_0" value="2"><span>C. Access软件</span></label><label class="option"><input type="radio" name="q1_0" value="3"><span>D. 由人员、数据、软件等构成的整体</span></label><div class="feedback" id="feedback1_0" hidden></div></fieldset><fieldset><legend>2. “防止成绩被录入为150分”主要属于什么控制？</legend><label class="option"><input type="radio" name="q1_1" value="0"><span>A. 安全性</span></label><label class="option"><input type="radio" name="q1_1" value="1"><span>B. 完整性</span></label><label class="option"><input type="radio" name="q1_1" value="2"><span>C. 文件压缩</span></label><label class="option"><input type="radio" name="q1_1" value="3"><span>D. 界面美化</span></label><div class="feedback" id="feedback1_1" hidden></div></fieldset><fieldset><legend>3. 关于数据与信息，哪项正确？</legend><label class="option"><input type="radio" name="q1_2" value="0"><span>A. 所有数字都不可能表达信息</span></label><label class="option"><input type="radio" name="q1_2" value="1"><span>B. 数据是符号记录，结合语义可表达信息</span></label><label class="option"><input type="radio" name="q1_2" value="2"><span>C. 数据只包括文字</span></label><label class="option"><input type="radio" name="q1_2" value="3"><span>D. 信息只能通过数据库产生</span></label><div class="feedback" id="feedback1_2" hidden></div></fieldset><fieldset><legend>4. 下列哪个描述最接近数据库？</legend><label class="option"><input type="radio" name="q1_3" value="0"><span>A. 一套查询按钮</span></label><label class="option"><input type="radio" name="q1_3" value="1"><span>B. 管理数据库的软件</span></label><label class="option"><input type="radio" name="q1_3" value="2"><span>C. 长期、有组织、可共享的相关数据集合</span></label><label class="option"><input type="radio" name="q1_3" value="3"><span>D. 仅数据库管理员本人</span></label><div class="feedback" id="feedback1_3" hidden></div></fieldset><fieldset><legend>5. 不同部门重复保存专业，且更新后互相矛盾，对应什么？</legend><label class="option"><input type="radio" name="q1_4" value="0"><span>A. 冗余与不一致</span></label><label class="option"><input type="radio" name="q1_4" value="1"><span>B. 实体与属性</span></label><label class="option"><input type="radio" name="q1_4" value="2"><span>C. 索引与视图</span></label><label class="option"><input type="radio" name="q1_4" value="3"><span>D. 授权与撤权</span></label><div class="feedback" id="feedback1_4" hidden></div></fieldset><div class="quiz-tools"><button type="submit">提交并查看解析</button><span class="result" id="result1" role="status"></span></div></form></section><div class="finish"><button type="button" class="secondary complete" data-ch="1">标记本节学完</button><a href="#ch2">下一节：数据库技术的发展 →</a></div></article><article class="chapter" id="ch2" aria-labelledby="title2"><header class="chapter-head"><div class="chapter-kicker">CHAPTER 02</div><h2 id="title2">数据库技术的发展</h2><p class="subtitle">从人工管理、文件系统到数据库系统</p></header>
+<h3>一、发展的动力：数据为什么要独立管理？</h3><p>设想教师最初只想统计本班平均分，数据随程序使用，用完就结束。后来学校希望多年保存、跨部门共享，并且能随时按学生、课程、专业查询。需求从“为一次计算准备数据”转向“长期管理共同的数据资源”，数据管理方式便随之发展。</p>
+<h3>二、三个发展阶段</h3><div class="table-wrap"><table><thead><tr><th scope="col">阶段</th><th scope="col">管理方式</th><th scope="col">主要特点</th><th scope="col">局限</th></tr></thead><tbody><tr><td>人工管理阶段</td><td>由程序员自行安排数据的输入、组织与使用</td><td>面向特定任务；数据通常不作为独立资源长期管理</td><td>数据与程序紧密结合，复用与共享困难</td></tr><tr><td>文件系统阶段</td><td>由操作系统文件系统管理文件，应用定义记录与处理逻辑</td><td>数据可长期保存在外存，文件可被反复使用</td><td>不同应用各建文件，冗余、不一致与程序依赖仍突出</td></tr><tr><td>数据库系统阶段</td><td>由DBMS统一组织、管理和控制数据</td><td>整体结构化、共享、可控冗余，具有较高数据独立性</td><td>需要设计、运维和权限管理，也有成本与复杂度</td></tr></tbody></table></div>
+<figure class="flow"><span>人工管理<br><b>程序自己管数据</b></span><i>→</i><span>文件系统<br><b>操作系统管理文件</b></span><i>→</i><span>数据库系统<br><b>DBMS统一管理数据</b></span><figcaption>图2　典型历史演进；不同管理方式在今天仍可能同时存在。</figcaption></figure>
+<h3>三、文件系统阶段的典型矛盾</h3><p>教务处的文件写着“001，张三，计算机”，学生处的文件也保存同样内容。重复保存称为<strong>数据冗余</strong>；转专业时只更新一处，两个文件出现矛盾，称为<strong>数据不一致</strong>。如果程序直接依赖固定字段位置，增加一个“联系电话”字段，就可能要求多套程序一起改动，说明程序与数据结构耦合较强。</p><p>文件系统本身负责文件命名、目录、读写和权限等，但通常不了解“选课学号必须存在于学生表”这样的业务约束。若每个应用自行实现这些检查，维护会困难。DBMS把许多共同需求集中提供，使多个应用围绕一致的数据定义工作。</p>
+<h3>四、两种数据独立性</h3><div class="table-wrap"><table><thead><tr><th scope="col">类型</th><th scope="col">含义</th><th scope="col">例子</th></tr></thead><tbody><tr><td>物理独立性</td><td>物理存储或访问方式改变时，应用的逻辑使用方式尽可能不变</td><td>调整数据文件布局、增加索引，查询的业务含义仍相同</td></tr><tr><td>逻辑独立性</td><td>数据库整体逻辑结构改变时，用户视图或应用尽可能不变</td><td>通过视图或映射，在底层增加字段后保留原应用接口</td></tr></tbody></table></div>
+<p>独立性是一种由抽象和映射支持的能力，不代表任意改表都不会影响程序。删掉应用正在读取的字段，仍可能破坏应用；合理设计可以降低这种影响。</p>
+<h3>五、数据库模型的发展与三阶段不是同一条分类轴</h3><p>在数据库系统阶段，曾出现层次模型、网状模型，后来关系模型广泛应用。E. F. Codd于1970年提出关系模型，使人们用关系及其运算描述数据，减少对底层指针路径的依赖。后续又有对象、文档、键值、图等多种数据组织方式，服务不同需求。</p><p>层次模型通常以树形父子结构组织数据；网状模型允许更复杂的联系；关系模型以关系组织数据，通过键与运算表达联系。它们属于数据模型的区别，不能直接替代“人工—文件—数据库”三个管理阶段。</p>
+<aside class="note"><strong>易混辨析</strong><p>数据库系统仍然要在文件和存储设备上保存数据。数据库技术是在其上增加结构、语义与统一管理机制，并非取消文件。使用电子表格也不自动等于已经建立了数据库系统。</p></aside><aside class="exam"><strong>考试重点</strong><p>按顺序记住三个管理阶段；能说明文件系统的冗余、不一致、共享与独立性问题；区分逻辑独立性和物理独立性，以及“管理阶段”和“数据模型”两种分类。</p></aside><section class="quiz" aria-labelledby="quizTitle2"><h3 id="quizTitle2">第2节 · 互动测试</h3><p class="subtitle">5道单选题，每题1分。提交后查看逐题解析，可修改后重答。</p><form data-quiz="2" id="quiz2"><fieldset><legend>1. 典型数据管理发展顺序是？</legend><label class="option"><input type="radio" name="q2_0" value="0"><span>A. 文件→人工→数据库</span></label><label class="option"><input type="radio" name="q2_0" value="1"><span>B. 人工→文件→数据库</span></label><label class="option"><input type="radio" name="q2_0" value="2"><span>C. 数据库→文件→人工</span></label><label class="option"><input type="radio" name="q2_0" value="3"><span>D. 人工→数据库→文件</span></label><div class="feedback" id="feedback2_0" hidden></div></fieldset><fieldset><legend>2. 物理数据独立性的例子是？</legend><label class="option"><input type="radio" name="q2_1" value="0"><span>A. 删除姓名字段而所有应用必然正常</span></label><label class="option"><input type="radio" name="q2_1" value="1"><span>B. 增加索引后应用查询含义不变</span></label><label class="option"><input type="radio" name="q2_1" value="2"><span>C. 改写学生的姓名</span></label><label class="option"><input type="radio" name="q2_1" value="3"><span>D. 取消所有外键</span></label><div class="feedback" id="feedback2_1" hidden></div></fieldset><fieldset><legend>3. 文件系统阶段的主要局限之一是？</legend><label class="option"><input type="radio" name="q2_2" value="0"><span>A. 无法在外存保存任何数据</span></label><label class="option"><input type="radio" name="q2_2" value="1"><span>B. 没有任何文件权限</span></label><label class="option"><input type="radio" name="q2_2" value="2"><span>C. 跨应用重复数据和程序依赖较突出</span></label><label class="option"><input type="radio" name="q2_2" value="3"><span>D. 所有数据必然实时一致</span></label><div class="feedback" id="feedback2_2" hidden></div></fieldset><fieldset><legend>4. 关于数据库与文件，哪项正确？</legend><label class="option"><input type="radio" name="q2_3" value="0"><span>A. 数据库取消了所有文件</span></label><label class="option"><input type="radio" name="q2_3" value="1"><span>B. 数据库可以建立在底层文件与存储之上</span></label><label class="option"><input type="radio" name="q2_3" value="2"><span>C. 有文件就是完整DBS</span></label><label class="option"><input type="radio" name="q2_3" value="3"><span>D. 数据库与存储无关</span></label><div class="feedback" id="feedback2_3" hidden></div></fieldset><fieldset><legend>5. 层次、网状、关系模型属于哪种分类？</legend><label class="option"><input type="radio" name="q2_4" value="0"><span>A. 人工管理的三个步骤</span></label><label class="option"><input type="radio" name="q2_4" value="1"><span>B. 数据模型类型</span></label><label class="option"><input type="radio" name="q2_4" value="2"><span>C. 三种完整性</span></label><label class="option"><input type="radio" name="q2_4" value="3"><span>D. 三级模式结构</span></label><div class="feedback" id="feedback2_4" hidden></div></fieldset><div class="quiz-tools"><button type="submit">提交并查看解析</button><span class="result" id="result2" role="status"></span></div></form></section><div class="finish"><button type="button" class="secondary complete" data-ch="2">标记本节学完</button><a href="#ch3">下一节：数据模型的三个层次 →</a></div></article><article class="chapter" id="ch3" aria-labelledby="title3"><header class="chapter-head"><div class="chapter-kicker">CHAPTER 03</div><h2 id="title3">数据模型的三个层次</h2><p class="subtitle">概念描述现实，逻辑组织数据，物理落实存储</p></header><h3>一、为什么数据库需要三个模型？</h3>
+<p>上一节我们学习了数据库的发展历程，知道数据库管理系统可以统一管理数据。</p>
+<p>但现在出现一个新问题：</p>
+<p>假设你是大学信息管理中心的工作人员，校长要求你建立一套学生管理系统，能够保存学生信息、课程信息以及考试成绩。</p>
+<p>你能不能直接打开Access，开始创建数据表？</p>
+<p>技术上当然可以，但这样做容易出错。</p>
+<p>例如：</p>
+<ul>
+<li>一个学生可以选修多少门课程？</li>
+<li>一门课程可以有多少名学生？</li>
+<li>学生成绩应该放在学生表还是课程表？</li>
+<li>学号是否允许重复？</li>
+<li>数据在计算机磁盘中如何存储？</li>
+</ul>
+<p>这些问题实际上处于不同的设计层次。</p>
+<p>为了避免混乱，数据库设计通常分为三个层次：</p>
+<p><strong>第一层：概念模型</strong></p>
+<p>现实世界中有哪些对象？它们之间是什么关系？</p>
+<p><strong>第二层：逻辑模型</strong></p>
+<p>如何把现实中的对象和关系组织成数据库的数据结构？</p>
+<p><strong>第三层：物理模型</strong></p>
+<p>数据最终如何在计算机存储设备中组织和访问？</p>
+<p>你可以先记住一句话：</p>
+<p><strong>概念模型描述现实，逻辑模型组织数据，物理模型落实存储。</strong></p>
+<h3>二、第一层：概念模型</h3>
+<h4>1. 概念模型要解决什么问题？</h4>
+<p>假设校长对你说：</p>
+<p>“我要一个学生成绩管理系统。”</p>
+<p>这句话太笼统了。你首先要弄清楚，学校的真实业务是什么样的。</p>
+<p>经过调查，你发现：</p>
+<ul>
+<li>学校有很多学生。</li>
+<li>学校开设了很多课程。</li>
+<li>一个学生可以选择多门课程。</li>
+<li>一门课程也可以被多个学生选择。</li>
+<li>学生选修课程后，会产生相应的成绩记录。</li>
+</ul>
+<p>这时候你还不需要考虑使用Access还是MySQL，也不需要考虑数据保存在什么硬盘上。</p>
+<p>你只需要准确描述现实中的对象和它们的关系。</p>
+<p>这就是概念模型的任务。</p>
+<p><strong>定义：概念模型是对现实世界中信息结构及其联系的抽象描述，通常独立于具体的数据库管理系统。</strong></p>
+<h4>2. 概念模型的三个重要概念</h4>
+<p>在常见的E-R概念模型中，有三个必须掌握的基本要素。</p>
+<figure><svg viewBox="0 0 100 70" width="85%" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="17" width="80" height="36" rx="2" stroke="#3778C2" stroke-width="2" fill="#DDEAFB" /><text x="50" y="40" text-anchor="middle" fill="#23558A" font-size="16" font-weight="600">学生</text></svg>
+</figure>
+<p><strong>① 实体（Entity）</strong></p>
+<p>现实世界中可以区分的对象。</p>
+<p>例如：学生、课程、教师。E-R图中通常用矩形表示实体类型。</p>
+<figure><svg viewBox="0 0 100 70" width="85%" xmlns="http://www.w3.org/2000/svg"><ellipse cx="50" cy="35" rx="43" ry="23" stroke="#278C65" stroke-width="2" fill="#DDF3E8" /><text x="50" y="40" text-anchor="middle" fill="#23664C" font-size="16" font-weight="600">学号</text></svg>
+</figure>
+<p><strong>② 属性（Attribute）</strong></p>
+<p>用于描述实体的特征。</p>
+<p>例如学生具有学号、姓名、专业等属性。传统E-R图中通常用椭圆表示属性。</p>
+<figure><svg viewBox="0 0 100 70" width="85%" xmlns="http://www.w3.org/2000/svg"><polygon points="50,7 94,35 50,63 6,35" fill="#F9EAD4" stroke="#BC873C" stroke-width="2" /><text x="50" y="40" text-anchor="middle" fill="#855B20" font-size="16" font-weight="600">选修</text></svg>
+</figure>
+<p><strong>③ 联系（Relationship）</strong></p>
+<p>描述实体之间的关联。</p>
+<p>例如：学生选修课程、教师教授课程。传统E-R图中通常用菱形表示联系。</p>
+<h4>3. 认识E-R图</h4>
+<p>E-R是 Entity-Relationship 的缩写，中文通常叫<strong>实体—联系模型</strong>。</p>
+<p>我们用学生选课的例子来画一张E-R图。</p>
+<figure><svg viewBox="0 0 340 224" width="100%" xmlns="http://www.w3.org/2000/svg"><rect x="12" y="93" width="91" height="45" rx="3" fill="#DFEAFB" stroke="#477FBF" stroke-width="2" /><text x="57" y="121" text-anchor="middle" font-size="17" font-weight="600" fill="#245486">学生</text><polygon points="169,89 222,115 169,141 116,115" fill="#F8E8D0" stroke="#BD893D" stroke-width="2" /><text x="169" y="120" text-anchor="middle" font-size="16" font-weight="600" fill="#80551F">选修</text><rect x="235" y="93" width="91" height="45" rx="3" fill="#DFEAFB" stroke="#477FBF" stroke-width="2" /><text x="280" y="121" text-anchor="middle" font-size="17" font-weight="600" fill="#245486">课程</text><path d="M103 115 H116 M222 115 H235" stroke="currentColor" stroke-width="1.5" /><text x="108" y="107" font-size="13" text-anchor="middle" fill="currentColor">m</text><text x="229" y="107" font-size="13" text-anchor="middle" fill="currentColor">n</text><ellipse cx="45" cy="29" rx="37" ry="19" fill="#E3F4E9" stroke="#51A57A" stroke-width="1.5" /><text x="45" y="34" font-size="13" text-anchor="middle" fill="#256548">学号</text><path d="M57 48 V93" stroke="currentColor" stroke-width="1.2" /><ellipse cx="119" cy="29" rx="34" ry="19" fill="#E3F4E9" stroke="#51A57A" stroke-width="1.5" /><text x="119" y="34" font-size="13" text-anchor="middle" fill="#256548">姓名</text><path d="M104 46 L83 93" stroke="currentColor" stroke-width="1.2" /><ellipse cx="256" cy="29" rx="38" ry="19" fill="#E3F4E9" stroke="#51A57A" stroke-width="1.5" /><text x="256" y="34" font-size="13" text-anchor="middle" fill="#256548">课程号</text><path d="M265 48 L271 93" stroke="currentColor" stroke-width="1.2" /><ellipse cx="306" cy="180" rx="30" ry="19" fill="#E3F4E9" stroke="#51A57A" stroke-width="1.5" /><text x="306" y="185" font-size="13" text-anchor="middle" fill="#256548">课程名</text><path d="M287 138 L301 161" stroke="currentColor" stroke-width="1.2" /><ellipse cx="169" cy="191" rx="36" ry="19" fill="#E3F4E9" stroke="#51A57A" stroke-width="1.5" /><text x="169" y="196" font-size="13" text-anchor="middle" fill="#256548">成绩</text><path d="M169 141 V172" stroke="currentColor" stroke-width="1.2" /></svg>
+</figure>
+<p>学生选课系统的简化E-R图：学生和课程之间是多对多联系，成绩作为选修联系的属性。</p>
+<p>为什么成绩连接在“选修”上，而不是直接连接在“学生”上？</p>
+<p>因为一个学生可能有多门课程的成绩。</p>
+<p>张三的高等数学是92分，英语是86分。</p>
+<p>成绩并不是仅由学生决定，而是由<strong>学生与某门课程的选修关系</strong>共同确定。</p>
+<p>这就是概念建模的意义：帮助我们把真实业务的逻辑关系分析清楚。</p>
+<h4>4. 实体之间的三种联系</h4>
+<p>这是考试高频知识点。</p>
+<p><strong>一对一（1:1）</strong></p>
+<p>例如：在某个简化管理规则下，一名学生对应一张唯一的校园卡。</p>
+<figure><svg viewBox="0 0 130 62" width="100%" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="17" width="45" height="28" rx="4" fill="#DFEAFB" stroke="#5B8CC7" /><text x="25" y="35" text-anchor="middle" font-size="12" fill="#245486">学生</text><path d="M48 31 H81" stroke="currentColor" stroke-width="1.5" /><text x="54" y="24" font-size="11" fill="currentColor">1</text><text x="73" y="24" font-size="11" fill="currentColor">1</text><rect x="81" y="17" width="46" height="28" rx="4" fill="#DDF3E8" stroke="#58A57C" /><text x="104" y="35" text-anchor="middle" font-size="12" fill="#256548">校园卡</text></svg>
+</figure>
+<p><strong>一对多（1:n）</strong></p>
+<p>例如：一个班级可以有多名学生，一名学生在某一时点只属于一个行政班。</p>
+<figure><svg viewBox="0 0 130 62" width="100%" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="17" width="45" height="28" rx="4" fill="#DFEAFB" stroke="#5B8CC7" /><text x="25" y="35" text-anchor="middle" font-size="12" fill="#245486">班级</text><path d="M48 31 H81" stroke="currentColor" stroke-width="1.5" /><text x="54" y="24" font-size="11" fill="currentColor">1</text><text x="73" y="24" font-size="11" fill="currentColor">n</text><rect x="81" y="17" width="46" height="28" rx="4" fill="#DDF3E8" stroke="#58A57C" /><text x="104" y="35" text-anchor="middle" font-size="12" fill="#256548">学生</text></svg>
+</figure>
+<p><strong>多对多（m:n）</strong></p>
+<p>例如：一个学生可以选多门课程，一门课程可以被多名学生选修。</p>
+<figure><svg viewBox="0 0 130 62" width="100%" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="17" width="45" height="28" rx="4" fill="#DFEAFB" stroke="#5B8CC7" /><text x="25" y="35" text-anchor="middle" font-size="12" fill="#245486">学生</text><path d="M48 31 H81" stroke="currentColor" stroke-width="1.5" /><text x="54" y="24" font-size="11" fill="currentColor">m</text><text x="73" y="24" font-size="11" fill="currentColor">n</text><rect x="81" y="17" width="46" height="28" rx="4" fill="#DDF3E8" stroke="#58A57C" /><text x="104" y="35" text-anchor="middle" font-size="12" fill="#256548">课程</text></svg>
+</figure>
+<h3>三、第二层：逻辑模型</h3>
+<h4>1. 为什么概念模型还不够？</h4>
+<p>现在我们已经画出了E-R图，知道有学生、课程和选修关系。</p>
+<p>但数据库管理系统需要的是能够实际组织和操作的数据结构。</p>
+<p>例如，Access使用的关系数据库模型，主要以二维表组织数据。</p>
+<p>所以，我们要把概念模型转换成逻辑模型。</p>
+<p><strong>定义：逻辑模型是按照特定数据模型的规则，对数据结构、数据之间的联系及约束进行描述，而不直接规定物理存储细节。</strong></p>
+<p>常见的逻辑数据模型包括层次模型、网状模型、关系模型等。</p>
+<p>本课程后续重点学习的是<strong>关系模型</strong>。</p>
+<h4>2. 把刚才的E-R图转换为关系表</h4>
+<p>概念模型告诉我们：</p>
+<p>学生与课程之间存在多对多的选修联系。</p>
+<p>现在将它转换为关系数据库中的表结构。</p>
+<p><strong>学生表 Student</strong></p>
+<div class="table-wrap"><table><thead><tr><th scope="col">学号</th><th scope="col">姓名</th></tr></thead><tbody><tr><td>001</td><td>张三</td></tr><tr><td>002</td><td>李四</td></tr></tbody></table></div>
+<p><strong>课程表 Course</strong></p>
+<div class="table-wrap"><table><thead><tr><th scope="col">课程号</th><th scope="col">课程名</th></tr></thead><tbody><tr><td>C01</td><td>高等数学</td></tr><tr><td>C02</td><td>大学英语</td></tr></tbody></table></div>
+<p><strong>选课表 Enrollment</strong></p>
+<div class="table-wrap"><table><thead><tr><th scope="col">学号</th><th scope="col">课程号</th><th scope="col">成绩</th></tr></thead><tbody><tr><td>001</td><td>C01</td><td>92</td></tr><tr><td>001</td><td>C02</td><td>86</td></tr><tr><td>002</td><td>C01</td><td>88</td></tr></tbody></table></div>
+<p>你可能会有一个疑问：</p>
+<p><strong>为什么明明只有学生和课程两个实体，最后却设计出了三张表？</strong></p>
+<p>因为学生和课程之间是多对多联系。</p>
+<p>在常见的关系数据库设计中，我们通过一张中间表来记录这种联系。</p>
+<p>这张中间表就是选课表。</p>
+<p>它保存的是：</p>
+<p>“哪位学生选修了哪门课程，以及取得了什么成绩。”</p>
+<h4>3. 主键与外键：理解表之间如何建立联系</h4>
+<p>这是逻辑模型中非常重要的两个概念。</p>
+<p><strong>主键（Primary Key）</strong></p>
+<p>用于唯一标识表中的每一条记录。</p>
+<p>例如，学生表中的学号可以作为主键，因为每个学生都应该有唯一的学号。</p>
+<p><strong>外键（Foreign Key）</strong></p>
+<p>一个表中用于引用另一张表的键的字段或字段组合，通常引用对方的主键。</p>
+<p>例如，选课表中的学号引用学生表中的学号。</p>
+<figure><svg viewBox="0 0 340 214" width="100%" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="9" width="135" height="83" rx="6" fill="#DFEAFB" stroke="#5E8FC8" /><rect x="8" y="9" width="135" height="28" rx="6" fill="#5D8FC8" /><text x="75" y="28" font-size="14" font-weight="600" fill="white" text-anchor="middle">学生表</text><text x="18" y="56" font-size="12" font-weight="600" fill="#235486">学号 PK</text><text x="18" y="76" font-size="12" fill="#235486">姓名</text><rect x="197" y="9" width="135" height="83" rx="6" fill="#DFEAFB" stroke="#5E8FC8" /><rect x="197" y="9" width="135" height="28" rx="6" fill="#5D8FC8" /><text x="264" y="28" font-size="14" font-weight="600" fill="white" text-anchor="middle">课程表</text><text x="207" y="56" font-size="12" font-weight="600" fill="#235486">课程号 PK</text><text x="207" y="76" font-size="12" fill="#235486">课程名</text><rect x="91" y="127" width="158" height="80" rx="6" fill="#E0F2E7" stroke="#6CAC86" /><rect x="91" y="127" width="158" height="28" rx="6" fill="#519B74" /><text x="170" y="146" font-size="14" font-weight="600" fill="white" text-anchor="middle">选课表</text><text x="101" y="169" font-size="12" font-weight="600" fill="#235A3B">学号 FK</text><text x="179" y="169" font-size="12" font-weight="600" fill="#235A3B">课程号 FK</text><text x="101" y="190" font-size="12" fill="#235A3B">成绩</text><path d="M75 92 V111 H126 V127 M264 92 V111 H215 V127" stroke="currentColor" stroke-width="1.6" fill="none" /><text x="116" y="106" font-size="11" fill="currentColor">1</text><text x="223" y="106" font-size="11" fill="currentColor">1</text><text x="131" y="123" font-size="11" fill="currentColor">n</text><text x="203" y="123" font-size="11" fill="currentColor">n</text></svg>
+</figure>
+<p>PK表示主键，FK表示外键。选课表可使用“学号＋课程号”作为联合主键（假设每名学生对每门课程只保留一条选课记录）。</p>
+<p>现在你应该能理解：</p>
+<p>概念模型中的“学生选修课程”，在关系逻辑模型中，可以转换成学生表、课程表和选课表。</p>
+<p>这就是从概念模型到逻辑模型的转换。</p>
+<h3>四、第三层：物理模型</h3>
+<h4>1. 逻辑模型完成后，还有什么问题？</h4>
+<p>我们已经决定使用三张表。</p>
+<p>但是计算机仍然需要解决：</p>
+<ul>
+<li>数据文件放在哪里？</li>
+<li>数据在磁盘上如何组织？</li>
+<li>查询时怎样更快地找到某条记录？</li>
+<li>是否需要建立索引？</li>
+<li>如何安排存储空间？</li>
+</ul>
+<p>这些属于物理模型关注的问题。</p>
+<p><strong>定义：物理模型描述数据在具体数据库系统中的物理存储组织及访问方式。</strong></p>
+<h4>2. 用图书馆来理解物理模型</h4>
+<p>假设你管理一座大型图书馆。</p>
+<p>概念模型关注的是：有哪些书、作者、读者，借阅关系是什么。</p>
+<p>逻辑模型关注的是：如何建立图书表、读者表、借阅表。</p>
+<p>物理模型关注的是：书放在哪个书架、如何编号、怎样快速找到一本书。</p>
+<p>数据库也是一样。</p>
+<p><strong>逻辑层：选课表</strong></p>
+<div class="table-wrap"><table><thead><tr><th scope="col">学号</th><th scope="col">课程号</th><th scope="col">成绩</th></tr></thead><tbody><tr><td>001</td><td>C01</td><td>92</td></tr><tr><td>001</td><td>C02</td><td>86</td></tr></tbody></table></div>
+<p><strong>物理层：数据文件与索引</strong></p>
+<p>数据库管理系统将逻辑数据映射到具体的存储结构。图中的数据页和索引仅用于说明原理。</p>
+<h4>3. 什么是索引？</h4>
+<p>索引是物理设计中一个非常典型的概念。</p>
+<p>想象一本1000页的教材。</p>
+<p>如果你想找到“数据库管理系统”这个词，有两种方法：</p>
+<p>第一种：从第一页开始，一页一页地找。</p>
+<p>第二种：先查看书后的索引，找到对应页码，再直接翻过去。</p>
+<p>数据库索引的作用类似于第二种方式。</p>
+<p>它可以帮助数据库管理系统更快地定位数据。</p>
+<p>不过，索引也会占用额外存储空间，并增加部分数据修改操作的维护成本，因此不是索引越多越好。</p>
+<h3>五、三个模型之间究竟如何转换？</h3>
+<p>现在我们把整个学生管理系统的设计过程串联起来。</p>
+<p>第一步：概念设计</p>
+<p><strong>确定业务对象及联系</strong></p>
+<p>学生、课程、选修关系，学生与课程是多对多联系。</p>
+<p>第二步：逻辑设计</p>
+<p><strong>转换为关系表结构</strong></p>
+<p>Student(学号, 姓名)</p>
+<p>Course(课程号, 课程名)</p>
+<p>Enrollment(学号, 课程号, 成绩)</p>
+<p>第三步：物理设计</p>
+<p><strong>确定存储与访问方式</strong></p>
+<p>选择具体数据库系统，规划数据文件、索引及其他存储结构。</p>
+<p>这里有一个特别重要的认识：</p>
+<p><strong>三个模型并不是三套互不相关的数据，而是对同一个现实业务从不同抽象层次进行描述。</strong></p>
+<p>而且，设计过程不是只能单向进行。</p>
+<p>例如，在物理设计时发现某种查询效率太低，可能需要重新调整逻辑结构；在逻辑设计时发现某个业务关系理解错误，也可能返回概念模型进行修改。</p>
+<h3>六、考试重点：三个模型的区别</h3>
+<div class="table-wrap"><table><thead><tr><th scope="col">比较项目</th><th scope="col">概念模型</th><th scope="col">逻辑模型</th><th scope="col">物理模型</th></tr></thead><tbody><tr><td>关注的问题</td><td>现实中有什么</td><td>数据如何组织</td><td>数据如何存储和访问</td></tr><tr><td>主要内容</td><td>实体、属性、联系</td><td>表、字段、键、约束等</td><td>数据文件、索引、存储组织</td></tr><tr><td>典型表示</td><td>E-R图</td><td>关系模式</td><td>物理存储设计</td></tr><tr><td>是否依赖具体DBMS</td><td>通常不依赖</td><td>依赖所选数据模型，较少涉及具体实现</td><td>与具体DBMS密切相关</td></tr><tr><td>学生系统案例</td><td>学生选修课程</td><td>学生表、课程表、选课表</td><td>建立索引、安排数据存储</td></tr></tbody></table></div>
+<h3>最容易混淆的两组概念</h3>
+<h4>1. 概念模型与逻辑模型</h4>
+<p>概念模型说：</p>
+<p>“学生可以选修多门课程。”</p>
+<p>逻辑模型说：</p>
+<p>“用Student、Course、Enrollment三张关系表表示学生选课业务。”</p>
+<p>前者描述业务语义，后者描述数据结构。</p>
+<h4>2. 逻辑模型与物理模型</h4>
+<p>逻辑模型说：</p>
+<p>“学生表以学号作为主键。”</p>
+<p>物理模型说：</p>
+<p>“为学号建立索引，以提高查询速度。”</p>
+<p>主键属于逻辑约束；索引属于物理访问结构。虽然某些数据库系统会自动为主键建立索引，但两者不是同一个概念。</p>
+<h3>七、一个容易考的扩展辨析</h3>
+<p>你后续学习数据库系统时，还可能遇到：</p>
+<p><strong>外模式、模式、内模式。</strong></p>
+<p>它们与今天的概念模型、逻辑模型、物理模型有关联，但不是完全相同的一组三层划分。</p>
+<p>数据库系统的三级模式结构通常是：</p>
+<ul>
+<li>外模式：用户或应用看到的局部数据视图。</li>
+<li>模式：数据库的整体逻辑结构。</li>
+<li>内模式：数据库的物理存储结构。</li>
+</ul>
+<p>今天学习的三个模型主要是数据库设计中的抽象层次。</p>
+<p>考试时一定要先看清题目问的是“数据模型的层次”，还是“数据库系统的三级模式结构”。</p><aside class="exam"><strong>本节串联</strong><p>概念设计确定学生、课程及其选修联系；逻辑设计形成三张表；物理设计规划数据页、文件与索引。三者是同一业务的不同抽象层次，设计允许反复迭代。</p></aside><section class="quiz" aria-labelledby="quizTitle3"><h3 id="quizTitle3">第3节 · 互动测试</h3><p class="subtitle">5道单选题，每题1分。提交后查看逐题解析，可修改后重答。</p><form data-quiz="3" id="quiz3"><fieldset><legend>1. E-R图主要用于哪个层次？</legend><label class="option"><input type="radio" name="q3_0" value="0"><span>A. 概念模型</span></label><label class="option"><input type="radio" name="q3_0" value="1"><span>B. 物理模型</span></label><label class="option"><input type="radio" name="q3_0" value="2"><span>C. 机器指令</span></label><label class="option"><input type="radio" name="q3_0" value="3"><span>D. 备份文件</span></label><div class="feedback" id="feedback3_0" hidden></div></fieldset><fieldset><legend>2. 教师可指导多名学生，每名学生只有一位导师，是？</legend><label class="option"><input type="radio" name="q3_1" value="0"><span>A. 1:1</span></label><label class="option"><input type="radio" name="q3_1" value="1"><span>B. 1:n</span></label><label class="option"><input type="radio" name="q3_1" value="2"><span>C. m:n</span></label><label class="option"><input type="radio" name="q3_1" value="3"><span>D. 不确定，完全没有规则</span></label><div class="feedback" id="feedback3_1" hidden></div></fieldset><fieldset><legend>3. 为什么选课的成绩是联系属性？</legend><label class="option"><input type="radio" name="q3_2" value="0"><span>A. 成绩只取决于学生姓名</span></label><label class="option"><input type="radio" name="q3_2" value="1"><span>B. 成绩只取决于课程</span></label><label class="option"><input type="radio" name="q3_2" value="2"><span>C. 成绩由具体学生与课程的组合确定</span></label><label class="option"><input type="radio" name="q3_2" value="3"><span>D. 所有学生成绩都相同</span></label><div class="feedback" id="feedback3_2" hidden></div></fieldset><fieldset><legend>4. 为成绩查询增加索引主要属于？</legend><label class="option"><input type="radio" name="q3_3" value="0"><span>A. 概念设计</span></label><label class="option"><input type="radio" name="q3_3" value="1"><span>B. 需求调查</span></label><label class="option"><input type="radio" name="q3_3" value="2"><span>C. 物理设计</span></label><label class="option"><input type="radio" name="q3_3" value="3"><span>D. 确定实体名称</span></label><div class="feedback" id="feedback3_3" hidden></div></fieldset><fieldset><legend>5. “概念、逻辑、物理模型”与“外模式、模式、内模式”的关系是？</legend><label class="option"><input type="radio" name="q3_4" value="0"><span>A. 完全相同的一组术语</span></label><label class="option"><input type="radio" name="q3_4" value="1"><span>B. 前者为设计抽象层次，后者为系统三级模式结构</span></label><label class="option"><input type="radio" name="q3_4" value="2"><span>C. 都仅指三张表</span></label><label class="option"><input type="radio" name="q3_4" value="3"><span>D. 前者仅用于绘图软件</span></label><div class="feedback" id="feedback3_4" hidden></div></fieldset><div class="quiz-tools"><button type="submit">提交并查看解析</button><span class="result" id="result3" role="status"></span></div></form></section><div class="finish"><button type="button" class="secondary complete" data-ch="3">标记本节学完</button><a href="#ch4">下一节：关系模型与完整性约束 →</a></div></article><article class="chapter" id="ch4" aria-labelledby="title4"><header class="chapter-head"><div class="chapter-kicker">CHAPTER 04</div><h2 id="title4">关系模型与完整性约束</h2><p class="subtitle">二维表、码与三种完整性规则</p></header><h3>一、为什么需要关系模型？</h3>
+<p>上一节我们学习了数据库的三个模型层次：</p>
+<ul>
+<li>概念模型：现实世界中有什么对象，它们有什么联系？</li>
+<li>逻辑模型：如何组织这些数据？</li>
+<li>物理模型：如何在计算机中存储和访问？</li>
+</ul>
+<p>今天的关系模型，就是一种非常重要的<strong>逻辑数据模型</strong>。</p>
+<p>先看一个实际问题。</p>
+<p>假设学校要建立学生选课系统，里面有20,000名学生、800门课程和数十万条选课记录。</p>
+<p>我们需要回答：</p>
+<ul>
+<li>如何组织这些数据，才能方便查询？</li>
+<li>如何区分不同的学生？</li>
+<li>如何知道某条成绩属于哪位学生、哪门课程？</li>
+<li>如何防止出现不存在的学生、重复学号和不合理成绩？</li>
+</ul>
+<p>关系模型正是为解决这类数据组织与约束问题提供了一套理论基础。</p>
+<p>关系模型由英国计算机科学家 E. F. Codd 于1970年系统提出，以数学中的集合论和关系理论为基础。</p>
+<p><strong>人物记忆：E. F. Codd — 关系模型</strong></p>
+<p>想象Codd站在一张巨大的二维表前，把原本复杂的数据关系整理成一行一行的记录。</p>
+<p>记忆关键词：1970年、关系模型、二维表、数学关系。</p>
+<h3>二、关系模型的基本概念</h3>
+<p>首先建立一个完整的学生信息表。</p>
+<p><strong>学生关系 Student</strong> (示例数据)</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">学号</th><th scope="col">姓名</th><th scope="col">专业</th><th scope="col">年龄</th></tr></thead><tbody><tr><td>001</td><td>张三</td><td>计算机</td><td>20</td></tr><tr><td>002</td><td>李四</td><td>计算机</td><td>19</td></tr></tbody></table></div>
+<p>下面所有概念都将围绕这张表进行讲解。</p>
+<h4>1. 关系（Relation）</h4>
+<p><strong>定义：关系是定义在若干个域上的元组集合。</strong></p>
+<p>在关系数据库中，关系通常以二维表的形式表示。</p>
+<p>例如上面的Student表，就是一个关系。</p>
+<p>但要注意，数学意义上的关系并不完全等同于普通Excel表格。</p>
+<p>在严格的关系模型中，关系具有以下特点：</p>
+<ul>
+<li>关系中的元组不能完全重复。</li>
+<li>元组的先后顺序没有意义。</li>
+<li>属性的排列顺序不影响关系的数学含义。</li>
+<li>每个属性具有相应的取值域。</li>
+</ul>
+<p>考试常见问法：</p>
+<p>“关系模型中，关系通常用什么表示？”</p>
+<p>答案：<strong>二维表。</strong></p>
+<h4>2. 元组（Tuple）</h4>
+<p><strong>定义：关系中的每一行称为一个元组。</strong></p>
+<p>例如：</p>
+<p>（001，张三，计算机，20）</p>
+<p>这一行表示一名学生的完整信息。</p>
+<p>你可以把元组理解为关系中的一条记录。</p>
+<p><strong>考试记忆：一行 = 一个元组。</strong></p>
+<h4>3. 属性（Attribute）</h4>
+<p><strong>定义：关系中的每一列所对应的数据项目称为属性。</strong></p>
+<p>例如学生关系有四个属性：</p>
+<p>学号、姓名、专业、年龄。</p>
+<p>属性描述的是数据的某个方面。</p>
+<p><strong>考试记忆：一列 = 一个属性。</strong></p>
+<h4>4. 域（Domain）</h4>
+<p>域是一个比较抽象，但很重要的概念。</p>
+<p><strong>定义：域是一组具有相同数据类型或语义的允许取值的集合。</strong></p>
+<p>例如：</p>
+<ul>
+<li>年龄的域：可以规定为0至150之间的整数。</li>
+<li>成绩的域：可以规定为0至100之间的数值。</li>
+<li>性别代码的域：可以由系统预先规定一组合法代码。</li>
+</ul>
+<p>需要注意，域不仅仅是数据类型，还可以包含语义上的取值范围。</p>
+<p>例如，年龄和成绩都可以使用整数类型，但它们的取值规则不一定相同。</p>
+<h4>5. 关系模式（Relation Schema）</h4>
+<p>这一概念也很容易出现在考试中。</p>
+<p>关系模式描述一个关系的结构，包括关系名、属性以及相关约束等。</p>
+<p>常用表示形式：</p>
+<p>R(A₁, A₂, …, Aₙ)</p>
+<p>例如：</p>
+<p>Student(学号, 姓名, 专业, 年龄)</p>
+<p>这里Student是关系名，括号里是属性名。</p>
+<p><strong>关系模式与关系实例的区别：</strong></p>
+<p>关系模式是表的结构定义；关系实例是某一时刻表中实际存在的数据集合。</p>
+<p>就像空白登记表的格式与已经填写的具体登记内容之间的区别。</p>
+<h3>三、码：如何唯一识别一条记录？</h3>
+<p>这一部分是关系模型中的核心难点。</p>
+<p>我们先思考：</p>
+<p>如果学校有两名学生都叫张三，如何区分他们？</p>
+<p>显然不能仅依靠姓名。</p>
+<p>因此需要某种能够唯一标识学生的属性。</p>
+<h4>1. 超码（Superkey）</h4>
+<p>超码是能够唯一标识关系中元组的一个属性集合。</p>
+<p>例如在学生关系中，如果学号唯一：</p>
+<p>{学号}、{学号，姓名}、{学号，姓名，专业}都能够唯一标识学生。</p>
+<p>但是后面两个集合包含了不必要的属性。</p>
+<p>这就引出了候选码。</p>
+<h4>2. 候选码（Candidate Key）</h4>
+<p><strong>定义：能够唯一标识关系中元组，并且不包含多余属性的最小属性集合，称为候选码。</strong></p>
+<p>注意两个条件：</p>
+<ul>
+<li>唯一性：能够区分不同元组。</li>
+<li>最小性：去掉其中任何一个属性，就不能再保证唯一标识。</li>
+</ul>
+<p>例如：</p>
+<p>假设学校规定每个学生的学号唯一，而且身份证件号也唯一。</p>
+<p>那么：</p>
+<ul>
+<li>学号可以是一个候选码。</li>
+<li>身份证件号也可以是一个候选码。</li>
+</ul>
+<p>一个关系可以有多个候选码。</p>
+<h4>3. 主码（Primary Key）</h4>
+<p><strong>定义：从候选码中选定的一个，用来作为关系的主要标识，称为主码，也称主键。</strong></p>
+<p>例如：</p>
+<p>Student(学号, 姓名, 身份证件号)</p>
+<p>假设学号和身份证件号都是候选码，学校决定使用学号作为主码。</p>
+<p>那么：</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">学号（主码）</th><th scope="col">姓名</th><th scope="col">身份证件号</th></tr></thead><tbody><tr><td>001</td><td>张三</td><td>证件A</td></tr><tr><td>002</td><td>李四</td><td>证件B</td></tr></tbody></table></div>
+<p>示意数据：身份证件号仍是候选码，但学号被选为主码。</p>
+<p><strong>特别注意：主码一定是候选码，但候选码不一定被选为主码。</strong></p>
+<h4>4. 外码（Foreign Key）</h4>
+<p>外码，也称外键。</p>
+<p><strong>定义：一个关系中的某个属性或属性组，用来引用另一个关系（或本关系）的候选码，从而建立关系之间的联系。</strong></p>
+<p>例如我们有：</p>
+<p>学生表：</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">学号（主码）</th><th scope="col">姓名</th></tr></thead><tbody><tr><td>001</td><td>张三</td></tr><tr><td>002</td><td>李四</td></tr></tbody></table></div>
+<p>选课表：</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">学号</th><th scope="col">课程号</th><th scope="col">成绩</th></tr></thead><tbody><tr><td>001</td><td>C01</td><td>92</td></tr><tr><td>001</td><td>C02</td><td>86</td></tr><tr><td>002</td><td>C01</td><td>88</td></tr></tbody></table></div>
+<p>选课表中的学号引用学生表中的学号。</p>
+<p>因此，选课表中的学号是一个外码。</p>
+<figure><svg viewBox="0 0 340 190" width="100%" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="12" width="134" height="110" rx="7" fill="#DFEAFB" stroke="#6190C8" /><rect x="8" y="12" width="134" height="30" rx="7" fill="#5D8FC8" /><text x="75" y="32" text-anchor="middle" font-size="14" font-weight="600" fill="white">学生表</text><text x="20" y="63" font-size="13" font-weight="600" fill="#245486">学号 PK</text><text x="20" y="87" font-size="12" fill="#245486">001 张三</text><text x="20" y="107" font-size="12" fill="#245486">002 李四</text><rect x="195" y="12" width="137" height="145" rx="7" fill="#E0F2E7" stroke="#70AC88" /><rect x="195" y="12" width="137" height="30" rx="7" fill="#529D75" /><text x="263" y="32" text-anchor="middle" font-size="14" font-weight="600" fill="white">选课表</text><text x="207" y="63" font-size="13" font-weight="600" fill="#235A3B">学号 FK</text><text x="207" y="87" font-size="12" fill="#235A3B">001 C01 92</text><text x="207" y="108" font-size="12" fill="#235A3B">001 C02 86</text><text x="207" y="129" font-size="12" fill="#235A3B">002 C01 88</text><path d="M142 62 H195" stroke="#B17B29" stroke-width="2.5" /><path d="M150 56 L142 62 L150 68 M187 56 L195 62 L187 68" stroke="#B17B29" stroke-width="2" fill="none" /><text x="169" y="51" text-anchor="middle" font-size="11" fill="#A5722B">引用</text><text x="170" y="181" font-size="12" text-anchor="middle" fill="currentColor">PK：主码　FK：外码</text></svg>
+</figure>
+<p>这里最容易出错的是：</p>
+<p><strong>外码不一定是它所在关系的主码，也不一定要求取值唯一。</strong></p>
+<p>因为同一个学生可以选修多门课程，所以选课表中可以出现多条学号为001的记录。</p>
+<p>但是这些学号必须满足参照完整性约束。</p>
+<h3>四、三种完整性约束</h3>
+<p>关系模型除了规定数据结构，还需要保证数据符合一定规则。</p>
+<p>你的PPT中列出的三种完整性约束是：</p>
+<ul>
+<li>实体完整性</li>
+<li>参照完整性</li>
+<li>用户定义完整性</li>
+</ul>
+<p>我们逐个理解。</p>
+<h4>1. 实体完整性（Entity Integrity）</h4>
+<p><strong>定义：关系的主码属性不能取空值。</strong></p>
+<p>在关系数据库中，主码还必须能够唯一标识每个元组。</p>
+<p>因此主键有两个基本要求：</p>
+<ul>
+<li>唯一</li>
+<li>非空</li>
+</ul>
+<p>例如学生表：</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">学号</th><th scope="col">姓名</th></tr></thead><tbody><tr><td>001</td><td>张三</td></tr><tr><td>002</td><td>李四</td></tr><tr><td>001</td><td>王五</td></tr></tbody></table></div>
+<p>第三行出现了重复学号。</p>
+<p>如果学号是主码，这种数据就违反了主键的唯一性要求。</p>
+<p>再看：</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">学号</th><th scope="col">姓名</th></tr></thead><tbody><tr><td>001</td><td>张三</td></tr><tr><td>NULL</td><td>李四</td></tr></tbody></table></div>
+<p>如果学号是主码，第二行也不合法，因为主码不能为NULL。</p>
+<p><strong>考试记忆：实体完整性 = 主码不能空，主码必须唯一。</strong></p>
+<p>严格来说，主码唯一性来自码的定义，实体完整性规则特别强调主码属性不能取空值。教材和考试常把两者合在一起考查。</p>
+<h4>2. 参照完整性（Referential Integrity）</h4>
+<p>这是三种完整性中最容易理解错的一种。</p>
+<p><strong>定义：外码的取值必须符合它所引用的关系中的候选码取值；在允许空值的情况下，也可以为空。</strong></p>
+<p>例如学生表：</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">学号</th><th scope="col">姓名</th></tr></thead><tbody><tr><td>001</td><td>张三</td></tr><tr><td>002</td><td>李四</td></tr></tbody></table></div>
+<p>选课表：</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">学号</th><th scope="col">课程号</th><th scope="col">成绩</th></tr></thead><tbody><tr><td>001</td><td>C01</td><td>92</td></tr><tr><td>002</td><td>C02</td><td>86</td></tr><tr><td>999</td><td>C01</td><td>90</td></tr></tbody></table></div>
+<p>这里的999在学生表中不存在。</p>
+<p>如果选课表的学号是引用学生表学号的外码，那么第三行违反了参照完整性。</p>
+<p>因为系统中不存在学号为999的学生，却出现了他的选课记录。</p>
+<p><strong>参照完整性违规示例</strong></p>
+<p>学生表中没有学号999，但选课表中出现了999的成绩记录。</p>
+<p>问题：外码引用了不存在的记录。</p>
+<p>需要注意：当删除一个已经被其他表引用的学生时，数据库可能拒绝删除，也可能按照事先设置的规则执行级联删除或置空操作。</p>
+<p>这些都是为了维护参照完整性。</p>
+<h4>3. 用户定义完整性（User-defined Integrity）</h4>
+<p>前面两种完整性主要关注数据标识和引用关系。</p>
+<p>但是现实业务中还有很多具体规则。</p>
+<p>例如：</p>
+<ul>
+<li>成绩必须在0至100之间。</li>
+<li>年龄必须大于等于0。</li>
+<li>学生姓名不能为空。</li>
+<li>课程学分必须为正数。</li>
+</ul>
+<p>这些规则可以通过字段约束、检查约束等方式实现。</p>
+<p><strong>定义：用户定义完整性是根据具体应用环境的语义要求，对数据设置的约束条件。</strong></p>
+<p>例如成绩表：</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">学号</th><th scope="col">课程号</th><th scope="col">成绩</th></tr></thead><tbody><tr><td>001</td><td>C01</td><td>92</td></tr><tr><td>002</td><td>C01</td><td>150</td></tr></tbody></table></div>
+<p>如果学校规定成绩范围为0至100，那么150就是非法数据。</p>
+<p>它违反的是用户定义完整性。</p>
+<h3>五、三种完整性约束对比</h3>
+<div class="table-wrap"><table><thead><tr><th scope="col">完整性类型</th><th scope="col">约束重点</th><th scope="col">典型错误</th></tr></thead><tbody><tr><td>实体完整性</td><td>主码标识</td><td>主码为空或重复</td></tr><tr><td>参照完整性</td><td>外码引用</td><td>引用不存在的学生</td></tr><tr><td>用户定义完整性</td><td>业务规则</td><td>成绩为150分</td></tr></tbody></table></div>
+<p>最实用的判断方法：</p>
+<p><strong>先看错误发生在哪里。</strong></p>
+<p>如果问题发生在主码上，优先考虑实体完整性。</p>
+<p>如果问题发生在外码引用上，优先考虑参照完整性。</p>
+<p>如果问题是成绩、年龄、学分等业务取值不符合规定，优先考虑用户定义完整性。</p>
+<p>本节末尾提供完整性判断与键概念互动测验。</p>
+<h3>七、考试容易混淆的概念</h3>
+<h4>1. 关系与关系模式</h4>
+<p>关系是具体的数据集合。</p>
+<p>关系模式是关系的结构定义。</p>
+<p>例如：</p>
+<p>Student(学号, 姓名, 专业)</p>
+<p>是关系模式。</p>
+<p>而包含张三、李四、王五三条记录的Student表，是某一时刻的关系实例。</p>
+<h4>2. 候选码与主码</h4>
+<p>候选码可能有多个，但一个关系只选定一个主码。</p>
+<p>主码一定是候选码。</p>
+<h4>3. 主码与外码</h4>
+<p>主码用于唯一标识本关系中的元组。</p>
+<p>外码用于建立与被引用关系之间的联系。</p>
+<p>外码可以重复，但必须符合参照完整性约束。</p>
+<h4>4. NULL与0</h4>
+<p>NULL表示缺失、未知或不适用等意义下的空值。</p>
+<p>0是一个确定的数值。</p>
+<p>例如，学生成绩为0分与成绩尚未录入是完全不同的含义。</p>
+<h3>补充：本课统一使用的数据集</h3><p>后续关系运算与SQL均以以下教学数据为准。学号使用文本保存前导零；成绩NULL表示尚未录入。数据为虚构示例。</p><div class="table-wrap"><table><caption>Student · 学生表（教学示例）</caption><thead><tr><th scope="col">学号 Sid</th><th scope="col">姓名 Sname</th><th scope="col">专业 Major</th><th scope="col">年龄 Age</th></tr></thead><tbody><tr><td>001</td><td>张三</td><td>计算机</td><td>20</td></tr><tr><td>002</td><td>李四</td><td>计算机</td><td>19</td></tr><tr><td>003</td><td>王五</td><td>经管</td><td>20</td></tr><tr><td>004</td><td>赵六</td><td>外语</td><td>18</td></tr></tbody></table></div><div class="table-wrap"><table><caption>Course · 课程表（教学示例）</caption><thead><tr><th scope="col">课程号 Cid</th><th scope="col">课程名 Cname</th><th scope="col">学分 Credit</th></tr></thead><tbody><tr><td>C01</td><td>高等数学</td><td>4</td></tr><tr><td>C02</td><td>大学英语</td><td>2</td></tr><tr><td>C03</td><td>数据库基础</td><td>3</td></tr></tbody></table></div><div class="table-wrap"><table><caption>Enrollment · 选课表（教学示例）</caption><thead><tr><th scope="col">学号 Sid</th><th scope="col">课程号 Cid</th><th scope="col">成绩 Grade</th></tr></thead><tbody><tr><td>001</td><td>C01</td><td>92</td></tr><tr><td>001</td><td>C02</td><td>86</td></tr><tr><td>002</td><td>C01</td><td>88</td></tr><tr><td>003</td><td>C02</td><td>59</td></tr><tr><td>003</td><td>C03</td><td>NULL</td></tr></tbody></table></div>
+<p>Student的主键是Sid；Course的主键是Cid；Enrollment的联合主键是(Sid, Cid)，两列分别还是外键。联合主键是<strong>一个由多个属性组成的主键</strong>，并非“有两个主键”。本课假设每名学生每门课程只保留一条选课记录；加入重修和不同学期时，应重新定义业务键。</p>
+<aside class="note"><strong>补充辨析 · 关系理论与SQL表</strong><p>严格关系是集合，不允许重复元组；普通SQL表和SELECT结果默认可能包含重复记录，需用主键、唯一约束或DISTINCT等机制控制。NULL不等于0，也不等于空字符串。复合主键中每个组成属性都必须非空。</p></aside><aside class="exam"><strong>考试重点</strong><p>一行是元组，一列是属性；候选码满足唯一性与最小性，最小性指没有多余属性；主键来自候选码；外键可重复，能否为空还要看NOT NULL、主键与业务规则。</p></aside><section class="quiz" aria-labelledby="quizTitle4"><h3 id="quizTitle4">第4节 · 互动测试</h3><p class="subtitle">5道单选题，每题1分。提交后查看逐题解析，可修改后重答。</p><form data-quiz="4" id="quiz4"><fieldset><legend>1. 关系中的一行与一列分别称为？</legend><label class="option"><input type="radio" name="q4_0" value="0"><span>A. 属性、元组</span></label><label class="option"><input type="radio" name="q4_0" value="1"><span>B. 域、主码</span></label><label class="option"><input type="radio" name="q4_0" value="2"><span>C. 元组、属性</span></label><label class="option"><input type="radio" name="q4_0" value="3"><span>D. 主码、域</span></label><div class="feedback" id="feedback4_0" hidden></div></fieldset><fieldset><legend>2. 候选码必须满足什么？</legend><label class="option"><input type="radio" name="q4_1" value="0"><span>A. 只有唯一性</span></label><label class="option"><input type="radio" name="q4_1" value="1"><span>B. 唯一性与最小性</span></label><label class="option"><input type="radio" name="q4_1" value="2"><span>C. 必须只有一个属性</span></label><label class="option"><input type="radio" name="q4_1" value="3"><span>D. 必须是姓名</span></label><div class="feedback" id="feedback4_1" hidden></div></fieldset><fieldset><legend>3. Enrollment以(Sid,Cid)为主键，关于Sid正确的是？</legend><label class="option"><input type="radio" name="q4_2" value="0"><span>A. 在选课表中必须单独唯一</span></label><label class="option"><input type="radio" name="q4_2" value="1"><span>B. 既是联合主键组成部分，也可以是外键</span></label><label class="option"><input type="radio" name="q4_2" value="2"><span>C. 不能重复且必须是数字</span></label><label class="option"><input type="radio" name="q4_2" value="3"><span>D. 只能是普通属性</span></label><div class="feedback" id="feedback4_2" hidden></div></fieldset><fieldset><legend>4. 插入学号999的选课，而Student无999，违反？</legend><label class="option"><input type="radio" name="q4_3" value="0"><span>A. 参照完整性</span></label><label class="option"><input type="radio" name="q4_3" value="1"><span>B. 仅用户定义完整性</span></label><label class="option"><input type="radio" name="q4_3" value="2"><span>C. 仅排序规则</span></label><label class="option"><input type="radio" name="q4_3" value="3"><span>D. 没有任何约束</span></label><div class="feedback" id="feedback4_3" hidden></div></fieldset><fieldset><legend>5. NULL成绩与0分的区别是？</legend><label class="option"><input type="radio" name="q4_4" value="0"><span>A. 完全相同</span></label><label class="option"><input type="radio" name="q4_4" value="1"><span>B. NULL表示暂缺等，0是已确定数值</span></label><label class="option"><input type="radio" name="q4_4" value="2"><span>C. NULL一定是不及格</span></label><label class="option"><input type="radio" name="q4_4" value="3"><span>D. 0表示尚未录入</span></label><div class="feedback" id="feedback4_4" hidden></div></fieldset><div class="quiz-tools"><button type="submit">提交并查看解析</button><span class="result" id="result4" role="status"></span></div></form></section><div class="finish"><button type="button" class="secondary complete" data-ch="4">标记本节学完</button><a href="#ch5">下一节：基本关系运算 →</a></div></article><article class="chapter" id="ch5" aria-labelledby="title5"><header class="chapter-head"><div class="chapter-kicker">CHAPTER 05</div><h2 id="title5">基本关系运算</h2><p class="subtitle">用结果表理解并、交、差、积、选择、投影与连接</p></header>
+<h3>一、从业务问题到关系运算</h3><p>“找出计算机专业学生”“只列出学生姓名”“把姓名与成绩放在同一张结果表中”都在查询数据，但需要的操作不同。关系代数以关系为输入，通过规定的运算得到新的关系，这种输入输出仍为关系的性质称为封闭性，使复杂查询可以由简单运算组合而成。</p>
+<h3>二、传统集合运算：并、交、差、笛卡尔积</h3><p>设R(Sid)={001,002}表示数学社成员，S(Sid)={002,003}表示英语社成员。并、交、差要求两个关系<strong>并相容</strong>：属性数相同，对应属性的域相容；必要时先重命名。不能把只有学号的一列直接与“学号、姓名”两列做并运算。</p><div class="table-wrap"><table><thead><tr><th scope="col">运算</th><th scope="col">含义</th><th scope="col">本例结果</th><th scope="col">容易出错之处</th></tr></thead><tbody><tr><td>并 R ∪ S</td><td>属于R或S的元组</td><td>{001,002,003}</td><td>集合并不会保留重复的002</td></tr><tr><td>交 R ∩ S</td><td>同时属于R与S的元组</td><td>{002}</td><td>要求整条元组匹配，而非随便某个值相同</td></tr><tr><td>差 R − S</td><td>属于R但不属于S的元组</td><td>{001}</td><td>S − R={003}，差不满足交换律</td></tr><tr><td>积 R × C</td><td>把R中每个元组与C中每个元组组合</td><td>若R有2行、C有3行，则有6行</td><td>属性数相加；同名属性需限定或重命名</td></tr></tbody></table></div>
+<p>笛卡尔积不要求两表存在实际关联。2名学生与3门课程会组合出6种可能，未必都是已选课记录。若R有m个元组、a个属性，S有n个元组、b个属性，则R×S有m×n个元组、a+b个属性。</p>
+<h3>三、选择：按条件筛选行</h3><p><strong>选择σ</strong>从一个关系中保留满足条件的元组，属性结构不变。例如σ<sub>Major='计算机'</sub>(Student)得到张三与李四的完整学生记录。它回答“哪些记录符合要求”。条件可用比较、与、或、非组合；筛选“年龄≥20且专业为计算机”时，张三满足，李四不满足。</p>
+<h3>四、投影：选取列，并去除重复</h3><p><strong>投影π</strong>从关系中选取指定属性，并在严格关系代数中去除重复元组。例如π<sub>Major</sub>(Student)得到计算机、经管、外语三个值。四名学生只有三个不同专业，投影后便只有三行。投影可能同时减少列数和行数。</p>
+<aside class="note"><strong>关键辨析 · SQL SELECT不是“选择运算”的同义词</strong><p>关系代数的选择对应SQL的WHERE筛行，投影对应SELECT列清单。SQL默认通常保留重复值，因此严格关系投影更接近SELECT DISTINCT Major FROM Student。</p></aside>
+<h3>五、连接：按联系组合多张表</h3><p><strong>条件连接</strong>可以理解为对笛卡尔积施加连接条件。等值连接使用“=”作为条件；自然连接在所有同名属性上匹配相等值，并在结果中只保留一份同名属性。实际SQL中常显式写JOIN … ON，避免同名字段变化导致含义变化。</p><p>Student与Enrollment按Sid相等做内连接，就能把“001”翻译为“张三”。张三选了两门课，所以连接后出现两行，这不是错误重复，而是“一名学生对应多条选课”的正确结果。赵六没有选课，内连接结果中不会出现他；如需保留他，应使用左外连接，未匹配的右表列填NULL。</p>
+<pre><code>SELECT S.Sname, E.Cid, E.Grade
+FROM Student AS S INNER JOIN Enrollment AS E
+ON S.Sid = E.Sid;</code></pre><div class="table-wrap"><table><caption>内连接结果 · 5行</caption><thead><tr><th scope="col">姓名</th><th scope="col">课程号</th><th scope="col">成绩</th></tr></thead><tbody><tr><td>张三</td><td>C01</td><td>92</td></tr><tr><td>张三</td><td>C02</td><td>86</td></tr><tr><td>李四</td><td>C01</td><td>88</td></tr><tr><td>王五</td><td>C02</td><td>59</td></tr><tr><td>王五</td><td>C03</td><td>NULL</td></tr></tbody></table></div>
+<h3>六、关系运算实验台</h3><p>下面的结果由本文件内的数据实时计算。切换操作，观察输入、条件与输出之间的对应关系。</p>
+<div class="lab"><label for="op">选择运算</label><select id="op"><option value="select">选择 σ：年龄≥指定值</option><option value="project">投影 π：专业（去重）</option><option value="join">连接 ⋈：学生与选课</option><option value="product">笛卡尔积 ×：学生与课程</option><option value="union">并 ∪：两个社团学号</option><option value="intersect">交 ∩：两个社团学号</option><option value="difference">差 −：数学社减英语社</option></select><div id="ageControl"><label for="age">年龄下限 <output id="ageValue">20</output> 岁</label><input id="age" type="range" min="18" max="22" value="20"></div><p id="opExplain" role="status"></p><div id="opResult"></div></div>
+<h3>七、组合查询：先想条件，再想输出</h3><p>查询“选修C01且成绩≥90的学生姓名”：先在Enrollment中选择Cid='C01'且Grade≥90，得到001的92分记录；再与Student按Sid连接，得到张三；最后投影Sname，仅留下姓名。写成思路是<strong>筛选选课 → 连接学生 → 提取姓名</strong>。数据库优化器可能调整实际执行顺序，但查询的逻辑含义应保持一致。</p>
+<details><summary>拓展：除运算在问什么？</summary><p>除运算常表达“全部满足”。若选课关系只保留(Sid,Cid)，用它除以“必修课程号集合”，可得到选修了集合中全部课程的学生学号。它与“至少选了一门必修课”不同。本课把除运算作为拓展理解，重点仍为前述七种运算。</p></details>
+<aside class="exam"><strong>考试重点</strong><p>选择筛行，投影取列且去重，连接按条件组合表；并、交、差要求并相容；笛卡尔积行数相乘、属性数相加；自然连接会合并同名连接列；内连接不保留未匹配行。</p></aside><section class="quiz" aria-labelledby="quizTitle5"><h3 id="quizTitle5">第5节 · 互动测试</h3><p class="subtitle">5道单选题，每题1分。提交后查看逐题解析，可修改后重答。</p><form data-quiz="5" id="quiz5"><fieldset><legend>1. πMajor(Student)在本课统一数据上有几行？</legend><label class="option"><input type="radio" name="q5_0" value="0"><span>A. 4行</span></label><label class="option"><input type="radio" name="q5_0" value="1"><span>B. 3行</span></label><label class="option"><input type="radio" name="q5_0" value="2"><span>C. 2行</span></label><label class="option"><input type="radio" name="q5_0" value="3"><span>D. 1行</span></label><div class="feedback" id="feedback5_0" hidden></div></fieldset><fieldset><legend>2. R={001,002}，S={002,003}，R−S等于？</legend><label class="option"><input type="radio" name="q5_1" value="0"><span>A. {001}</span></label><label class="option"><input type="radio" name="q5_1" value="1"><span>B. {003}</span></label><label class="option"><input type="radio" name="q5_1" value="2"><span>C. {002}</span></label><label class="option"><input type="radio" name="q5_1" value="3"><span>D. {001,002,003}</span></label><div class="feedback" id="feedback5_1" hidden></div></fieldset><fieldset><legend>3. 4行4列的Student与3行3列的Course作笛卡尔积，结果是？</legend><label class="option"><input type="radio" name="q5_2" value="0"><span>A. 7行7列</span></label><label class="option"><input type="radio" name="q5_2" value="1"><span>B. 12行12列</span></label><label class="option"><input type="radio" name="q5_2" value="2"><span>C. 12行7列</span></label><label class="option"><input type="radio" name="q5_2" value="3"><span>D. 7行12列</span></label><div class="feedback" id="feedback5_2" hidden></div></fieldset><fieldset><legend>4. 查询“计算机专业学生的姓名”，核心操作是？</legend><label class="option"><input type="radio" name="q5_3" value="0"><span>A. 只做并</span></label><label class="option"><input type="radio" name="q5_3" value="1"><span>B. 先选择再投影</span></label><label class="option"><input type="radio" name="q5_3" value="2"><span>C. 先差再交</span></label><label class="option"><input type="radio" name="q5_3" value="3"><span>D. 只做积</span></label><div class="feedback" id="feedback5_3" hidden></div></fieldset><fieldset><legend>5. Student与Enrollment按Sid内连接，未选课的赵六会怎样？</legend><label class="option"><input type="radio" name="q5_4" value="0"><span>A. 仍有一条带NULL的记录</span></label><label class="option"><input type="radio" name="q5_4" value="1"><span>B. 不会出现在结果中</span></label><label class="option"><input type="radio" name="q5_4" value="2"><span>C. 产生每门课的一条记录</span></label><label class="option"><input type="radio" name="q5_4" value="3"><span>D. 被从Student永久删除</span></label><div class="feedback" id="feedback5_4" hidden></div></fieldset><div class="quiz-tools"><button type="submit">提交并查看解析</button><span class="result" id="result5" role="status"></span></div></form></section><div class="finish"><button type="button" class="secondary complete" data-ch="5">标记本节学完</button><a href="#ch6">下一节：数据库设计 →</a></div></article><article class="chapter" id="ch6" aria-labelledby="title6"><header class="chapter-head"><div class="chapter-kicker">CHAPTER 06</div><h2 id="title6">数据库设计</h2><p class="subtitle">从业务需求到E-R图、关系模式与规范化</p></header>
+<h3>一、先分析问题，再创建表</h3><p>如果一开始就做一张大表：选课(学号, 姓名, 专业, 课程号, 课程名, 学分, 成绩)，看起来很方便，但张三每选一门课就重复一次姓名和专业，课程信息也会被重复存储。数据量增加后，这种设计容易产生三类异常。</p><div class="table-wrap"><table><thead><tr><th scope="col">异常</th><th scope="col">大表中的问题</th></tr></thead><tbody><tr><td>更新异常</td><td>C01改名时必须修改多行，漏一行就不一致</td></tr><tr><td>插入异常</td><td>新开课程还没有学生选修时，难以在以选课为核心的大表中独立保存课程</td></tr><tr><td>删除异常</td><td>删除某门课程最后一条选课记录，可能连课程名与学分也一起丢失</td></tr></tbody></table></div>
+<h3>二、数据库设计的六个阶段</h3><div class="table-wrap"><table><thead><tr><th scope="col">阶段</th><th scope="col">解决的问题</th><th scope="col">主要成果</th></tr></thead><tbody><tr><td>需求分析</td><td>谁使用？需要保存什么？有哪些业务规则？</td><td>数据需求、功能需求、数据字典与规则</td></tr><tr><td>概念结构设计</td><td>有哪些实体、属性与联系？</td><td>E-R模型</td></tr><tr><td>逻辑结构设计</td><td>如何转换成所选模型的数据结构？</td><td>关系模式、键、约束与规范化结果</td></tr><tr><td>物理结构设计</td><td>数据如何存储与高效访问？</td><td>文件、索引、访问路径等方案</td></tr><tr><td>实施</td><td>如何建库并导入、编写和测试应用？</td><td>表、约束、初始数据与应用</td></tr><tr><td>运行与维护</td><td>如何保障长期可用并适应变化？</td><td>备份、恢复、监控、权限管理与优化</td></tr></tbody></table></div>
+<p>设计过程允许迭代。例如允许重修以后，原来的“同一学生同一门课只有一条记录”不再成立，需要返回需求与逻辑设计，增加学期、开课编号或尝试次数等信息。</p>
+<h3>三、明确本课的需求与假设</h3><ul><li>学生以学号区分，姓名可以重复；每名学生有一个专业和年龄。</li><li>课程以课程号区分，课程名称不强制唯一；学分必须大于0。</li><li>学生与课程是多对多联系；每个学生对每门课程只保留一条选课。</li><li>选课必须属于已存在的学生和课程；成绩可以暂缺，录入后必须在0至100之间。</li></ul><p>需求决定联系类型和键。不能仅凭示例数据中姓名恰好不同，就断言姓名是候选码。码要由整个业务规则保证，而非由某个时刻的数据偶然满足。</p>
+<h3>四、从E-R模型转换成关系模式</h3><p>第三节的E-R图中，学生、课程是实体，选修是联系，成绩是联系的属性。一个学生会有多门课程成绩，一门课程也有多名学生成绩，成绩由“学生＋课程”共同决定，所以挂在“选修”联系上。</p><figure><svg viewBox="0 0 780 260" role="img" aria-labelledby="relTitle"><title id="relTitle">学生和课程通过选课表形成两个一对多联系；选课主键为学号与课程号组合</title><g fill="#f0f7f6" stroke="#b5cdc7"><rect x="10" y="30" width="210" height="180" rx="8"/><rect x="285" y="10" width="210" height="225" rx="8"/><rect x="560" y="30" width="210" height="180" rx="8"/></g><g fill="#123d39" font-size="17"><text x="30" y="60" font-weight="bold">Student 学生</text><text x="30" y="98">Sid　PK</text><text x="30" y="129">Sname　姓名</text><text x="30" y="160">Major / Age</text><text x="305" y="40" font-weight="bold">Enrollment 选课</text><text x="305" y="85">Sid　PK① / FK</text><text x="305" y="120">Cid　PK② / FK</text><text x="305" y="155">Grade　成绩</text><text x="305" y="198" font-size="14">联合主键：(Sid, Cid)</text><text x="580" y="60" font-weight="bold">Course 课程</text><text x="580" y="98">Cid　PK</text><text x="580" y="129">Cname　课程名</text><text x="580" y="160">Credit　学分</text></g><g stroke="#ba752c" fill="none" stroke-width="2"><path d="M220 95 H250 V80 H285"/><path d="M560 95 H530 V115 H495"/></g><g font-size="16" fill="#8b541f"><text x="229" y="82">1</text><text x="262" y="70">n</text><text x="539" y="82">1</text><text x="505" y="108">n</text></g></svg><figcaption>图：关系模式。两个1:n联系共同实现学生与课程之间的m:n联系。</figcaption></figure><div class="table-wrap"><table><thead><tr><th scope="col">联系类型</th><th scope="col">常用转换规则</th><th scope="col">例子与约束</th></tr></thead><tbody><tr><td>1:1</td><td>可在一端引入另一端键，并加唯一约束；结合参与约束决定放在哪一端</td><td>校园卡引用学号，并限制学号不重复</td></tr><tr><td>1:n</td><td>将1端的键放入n端作为外键，联系属性也可放在n端</td><td>Student中保存班级号，引用Class</td></tr><tr><td>m:n</td><td>建立联系表，纳入两端键及联系属性</td><td>Enrollment(Sid,Cid,Grade)，联合主键为(Sid,Cid)</td></tr></tbody></table></div>
+<h3>五、规范化：让事实存放在合适的位置</h3><p><strong>函数依赖X→Y</strong>表示在合法关系实例中，只要两个元组的X相同，Y就必须相同。例如Sid→Sname,Major,Age；Cid→Cname,Credit；(Sid,Cid)→Grade。这是业务语义，不是简单的数值计算函数。</p><p><strong>第一范式1NF：</strong>每个属性在所采用的关系模型中取不可再分的原子值，不把“C01,C02”塞进一个课程号单元格。原子性取决于本应用所需操作的粒度；如果需要逐门查课程，就应按课程分别记录。</p><p><strong>第二范式2NF：</strong>在1NF基础上，每个非主属性对每个候选码完全函数依赖，消除非主属性对候选码的部分依赖。在大选课表中，姓名只依赖联合键中的Sid，课程名只依赖Cid，因此违反2NF。拆出学生表和课程表可以解决。</p><p><strong>第三范式3NF：</strong>对每个非平凡函数依赖X→A，X是超码，或A是主属性（属于某个候选码）。入门时可理解为进一步消除非主属性对候选码的传递依赖。例如Student(Sid,DeptId,DeptName)中，Sid→DeptId且DeptId→DeptName，系名应放入独立的Department表，由系号引用。</p>
+<aside class="note"><strong>辨析 · 拆表并非越多越好</strong><p>分解要保留原有信息，关注无损连接，并尽量保持依赖。这里三表可通过合法主外键连接恢复选课信息。规范化旨在减少不合理冗余和异常，实际系统还要兼顾查询与维护成本。</p></aside>
+<h3>六、物理设计、实施与维护</h3><p>常按学生查询成绩，可评估Sid相关索引；常按课程查询，也可评估Cid索引。索引改善部分检索，但增加空间与更新维护成本。选择类型时，学号“001”是编号，不用于算术，应采用文本；成绩用可比较的数值。不要用字符串“未录入”混入成绩列，应使用NULL表达缺失。</p><p>实施时先建被引用的学生、课程，再建选课；导入时先导入父表再导入子表。测试重复学号、不存在的课程、150分等非法输入是否被拒绝。运行期间按计划备份并演练恢复，为教师、学生和管理员配置适当权限。</p>
+<aside class="exam"><strong>考试重点</strong><p>需求→概念→逻辑→物理→实施→维护；E-R图属于概念设计，关系模式与规范化属于逻辑设计，索引属于物理设计。多对多需联系表；2NF看部分依赖，3NF入门重点看传递依赖。</p></aside><section class="quiz" aria-labelledby="quizTitle6"><h3 id="quizTitle6">第6节 · 互动测试</h3><p class="subtitle">5道单选题，每题1分。提交后查看逐题解析，可修改后重答。</p><form data-quiz="6" id="quiz6"><fieldset><legend>1. 数据库设计中，确定用户数据需求属于？</legend><label class="option"><input type="radio" name="q6_0" value="0"><span>A. 需求分析</span></label><label class="option"><input type="radio" name="q6_0" value="1"><span>B. 物理设计</span></label><label class="option"><input type="radio" name="q6_0" value="2"><span>C. 运行维护</span></label><label class="option"><input type="radio" name="q6_0" value="3"><span>D. 压缩备份</span></label><div class="feedback" id="feedback6_0" hidden></div></fieldset><fieldset><legend>2. 学生与课程m:n联系通常转换为？</legend><label class="option"><input type="radio" name="q6_1" value="0"><span>A. 只建一张课程表</span></label><label class="option"><input type="radio" name="q6_1" value="1"><span>B. 在学生单元格中存逗号分隔的所有课程</span></label><label class="option"><input type="radio" name="q6_1" value="2"><span>C. 学生表、课程表及选课联系表</span></label><label class="option"><input type="radio" name="q6_1" value="3"><span>D. 删除所有联系属性</span></label><div class="feedback" id="feedback6_1" hidden></div></fieldset><fieldset><legend>3. 联合键(Sid,Cid)的大表中，姓名只依赖Sid，主要说明？</legend><label class="option"><input type="radio" name="q6_2" value="0"><span>A. 存在部分依赖，需考虑2NF</span></label><label class="option"><input type="radio" name="q6_2" value="1"><span>B. 完全没有冗余</span></label><label class="option"><input type="radio" name="q6_2" value="2"><span>C. 一定满足全部范式</span></label><label class="option"><input type="radio" name="q6_2" value="3"><span>D. 只需修改字体</span></label><div class="feedback" id="feedback6_2" hidden></div></fieldset><fieldset><legend>4. Sid→DeptId，DeptId→DeptName所引发的冗余，入门时主要用什么解释？</legend><label class="option"><input type="radio" name="q6_3" value="0"><span>A. 笛卡尔积</span></label><label class="option"><input type="radio" name="q6_3" value="1"><span>B. 传递依赖与3NF</span></label><label class="option"><input type="radio" name="q6_3" value="2"><span>C. 安全性</span></label><label class="option"><input type="radio" name="q6_3" value="3"><span>D. 并相容</span></label><div class="feedback" id="feedback6_3" hidden></div></fieldset><fieldset><legend>5. 加入重修与学期后，原主键(Sid,Cid)是否必然仍足够？</legend><label class="option"><input type="radio" name="q6_4" value="0"><span>A. 必然足够</span></label><label class="option"><input type="radio" name="q6_4" value="1"><span>B. 应重新分析业务键</span></label><label class="option"><input type="radio" name="q6_4" value="2"><span>C. 应删除Sid</span></label><label class="option"><input type="radio" name="q6_4" value="3"><span>D. 直接使用姓名即可</span></label><div class="feedback" id="feedback6_4" hidden></div></fieldset><div class="quiz-tools"><button type="submit">提交并查看解析</button><span class="result" id="result6" role="status"></span></div></form></section><div class="finish"><button type="button" class="secondary complete" data-ch="6">标记本节学完</button><a href="#ch7">下一节：SQL与Access应用 →</a></div></article><article class="chapter" id="ch7" aria-labelledby="title7"><header class="chapter-head"><div class="chapter-kicker">CHAPTER 07</div><h2 id="title7">SQL与Access应用</h2><p class="subtitle">把关系理论变成可操作的查询与数据库应用</p></header>
+<h3>一、SQL是什么？</h3><p>SQL是结构化查询语言，用来定义、查询、修改和控制关系数据库中的数据。它通常是声明式的：说明“要什么结果”，由DBMS决定具体访问路径。SQL有通用核心，也有方言差异；本节明确区分通用示例与Access界面操作。</p><div class="table-wrap"><table><thead><tr><th scope="col">类别</th><th scope="col">常见语句</th><th scope="col">作用</th></tr></thead><tbody><tr><td>数据定义 DDL</td><td>CREATE、ALTER、DROP</td><td>建立、修改、删除数据库对象的定义</td></tr><tr><td>数据操纵 DML</td><td>INSERT、UPDATE、DELETE</td><td>新增、修改、删除数据行</td></tr><tr><td>数据查询（常单列为DQL）</td><td>SELECT</td><td>检索数据；有的教材将查询归入DML</td></tr><tr><td>数据控制 DCL</td><td>GRANT、REVOKE</td><td>授权与撤权；是否支持和语法取决于DBMS</td></tr><tr><td>事务控制</td><td>COMMIT、ROLLBACK</td><td>提交或撤销事务；Access常通过应用或API管理事务</td></tr></tbody></table></div>
+<h3>二、建表：把键与约束写清楚</h3><p>下面是<strong>通用SQL教学示例，不是承诺可原样运行于所有DBMS的Access脚本</strong>。TEXT/VARCHAR、CHECK及事务语法等细节随系统不同。Access建议按后面的“表设计视图”设置字段类型、必填与有效性规则。</p><pre><code>CREATE TABLE Student (
+  Sid VARCHAR(3) PRIMARY KEY,
+  Sname VARCHAR(30) NOT NULL,
+  Major VARCHAR(30),
+  Age INTEGER CHECK (Age &gt;= 0 AND Age &lt;= 150)
+);
+CREATE TABLE Course (
+  Cid VARCHAR(3) PRIMARY KEY,
+  Cname VARCHAR(60) NOT NULL,
+  Credit INTEGER CHECK (Credit &gt; 0)
+);
+CREATE TABLE Enrollment (
+  Sid VARCHAR(3) NOT NULL,
+  Cid VARCHAR(3) NOT NULL,
+  Grade INTEGER CHECK (Grade &gt;= 0 AND Grade &lt;= 100),
+  PRIMARY KEY (Sid, Cid),
+  FOREIGN KEY (Sid) REFERENCES Student(Sid),
+  FOREIGN KEY (Cid) REFERENCES Course(Cid)
+);</code></pre>
+<p>PRIMARY KEY负责唯一与非空；FOREIGN KEY规定引用；CHECK表达业务范围。Grade未声明NOT NULL，允许成绩暂缺。许多SQL系统中，CHECK条件结果为UNKNOWN（如Grade为NULL）不会按FALSE拒绝；若业务要求必须有成绩，还应另加NOT NULL。</p>
+<h3>三、单表查询：SELECT、WHERE、ORDER BY</h3><pre><code>SELECT Sid, Sname, Age
+FROM Student
+WHERE Major = &#x27;计算机&#x27; AND Age &gt;= 19
+ORDER BY Age DESC, Sid ASC;</code></pre>
+<p>SELECT规定输出列，FROM指定来源，WHERE筛选记录，ORDER BY排序。DESC为降序，ASC为升序，第二排序键用于前一个键相同时比较。本例先显示20岁的张三，再显示19岁的李四。没有ORDER BY时不能依赖结果的返回顺序。</p><pre><code>SELECT DISTINCT Major FROM Student;
+SELECT Sid, Cid FROM Enrollment WHERE Grade IS NULL;
+SELECT Sid, Cid FROM Enrollment WHERE Grade BETWEEN 60 AND 100;</code></pre>
+<p>DISTINCT消除重复结果；BETWEEN包含两端；判断空值用IS NULL或IS NOT NULL，不能写Grade = NULL。因为未知值与一个值比较仍可能是UNKNOWN，WHERE只保留条件为TRUE的行。因此Grade &lt;&gt; 60也不会自动包括成绩未知的记录。</p>
+<h3>四、多表连接：从学号得到姓名</h3><p>下面是可用于本例Access查询SQL视图的三表内连接写法。Access多表连接经常需要用括号明确嵌套关系。</p><pre><code>SELECT S.Sname, C.Cname, E.Grade
+FROM (Student AS S INNER JOIN Enrollment AS E
+      ON S.Sid = E.Sid)
+INNER JOIN Course AS C ON E.Cid = C.Cid
+WHERE E.Grade &gt;= 90;</code></pre>
+<p>结果是“张三，高等数学，92”。ON说明两表如何匹配，WHERE进一步筛选匹配后的数据。即使未在关系窗口预先建立表关系，也可以在查询中显式写连接；但查询连接本身不会自动建立或强制外键完整性。</p>
+<h3>五、分组与聚合：WHERE和HAVING怎么分工？</h3><pre><code>SELECT Cid, COUNT(*) AS SelectedCount,
+       COUNT(Grade) AS GradedCount,
+       AVG(Grade) AS AvgGrade
+FROM Enrollment
+GROUP BY Cid
+HAVING AVG(Grade) &gt;= 70;</code></pre><div class="table-wrap"><table><caption>分组查询结果：C03的平均分为NULL，未通过HAVING条件</caption><thead><tr><th scope="col">Cid</th><th scope="col">选课人数 COUNT(*)</th><th scope="col">已有成绩 COUNT(Grade)</th><th scope="col">平均分 AVG(Grade)</th></tr></thead><tbody><tr><td>C01</td><td>2</td><td>2</td><td>90</td></tr><tr><td>C02</td><td>2</td><td>2</td><td>72.5</td></tr></tbody></table></div>
+<p>WHERE在分组之前筛原始行；GROUP BY将相同分组值归为一组；HAVING在分组之后筛分组结果。COUNT(*)统计行数，COUNT(Grade)忽略NULL，AVG也忽略NULL而不是将它当作0。C03有人选课，但成绩未录入，其COUNT(*)=1、COUNT(Grade)=0、AVG(Grade)=NULL。</p>
+<h3>六、数据修改：先确认条件，再执行</h3><pre><code>INSERT INTO Enrollment (Sid, Cid, Grade)
+VALUES (&#x27;002&#x27;, &#x27;C02&#x27;, 80);
+
+UPDATE Enrollment SET Grade = 90
+WHERE Sid = &#x27;001&#x27; AND Cid = &#x27;C02&#x27;;
+
+DELETE FROM Enrollment
+WHERE Sid = &#x27;003&#x27; AND Cid = &#x27;C03&#x27;;</code></pre>
+<p>这些语句是独立说明，网页中的基准数据不会被它们改动。UPDATE或DELETE省略WHERE会作用于所有行；实际操作前可先用相同WHERE条件写SELECT确认范围。DELETE删除记录，DROP TABLE删除表对象及其数据，含义不同。</p>
+<h3>七、事务：多个步骤作为一个工作单元</h3><p>选课可能同时需要“插入选课记录”和“扣减剩余名额”。若只完成一步就失败，数据会矛盾。事务把相关操作组织成整体，成功提交，失败撤销。ACID分别指原子性、一致性、隔离性、持久性：整体完成；维护约束；协调并发；提交结果在系统承诺的故障模型下可持续保存。具体隔离级别决定并发可见性，不宜理解为所有事务总是完全互不影响。</p>
+<h3>八、SQL结果实验室</h3><p>选择一个预设查询，点击运行观察结果。这里是<strong>教学演示器</strong>，仅计算以下预设查询，不是完整SQL引擎，也不连接真实数据库。</p><div class="lab"><label for="sqlPreset">预设查询</label><select id="sqlPreset"><option value="filter">查询计算机专业学生</option><option value="distinct">查询不重复的专业</option><option value="join">连接三表：姓名、课程名、成绩</option><option value="group">按课程统计人数与平均分</option><option value="null">查找尚未录入成绩的记录</option><option value="left">左连接：保留未选课学生</option></select><pre><code id="sqlCode"></code></pre><button id="runSql" type="button">运行预设查询</button><p id="sqlStatus" role="status">尚未运行。</p><div id="sqlResult"></div></div>
+<h3>九、Access：认识六类常用对象</h3><div class="table-wrap"><table><thead><tr><th scope="col">对象</th><th scope="col">职责</th><th scope="col">本课中的应用</th></tr></thead><tbody><tr><td>表 Table</td><td>存储原始数据，定义字段、类型和键</td><td>Student、Course、Enrollment</td></tr><tr><td>查询 Query</td><td>按条件检索、组合、统计或修改数据</td><td>成绩单、平均分统计</td></tr><tr><td>窗体 Form</td><td>提供便于输入和浏览的交互界面</td><td>成绩录入窗体</td></tr><tr><td>报表 Report</td><td>组织用于输出、打印的版式</td><td>按学生分组的成绩单</td></tr><tr><td>宏 Macro</td><td>自动执行一系列动作</td><td>打开窗体、运行操作流程</td></tr><tr><td>模块 Module</td><td>以VBA编写程序逻辑</td><td>复杂校验或事件处理</td></tr></tbody></table></div>
+<h3>十、Access跟做实训：从空库到成绩单</h3><p>以下针对桌面版Access的常用工作流程，界面名称可能随版本略有不同。网页无需安装Access即可阅读和互动；完成真实建库实训则需要相应软件。</p><ol><li><strong>新建空白数据库：</strong>保存为“学生选课.accdb”，确定保存位置。</li><li><strong>以设计视图创建Student：</strong>Sid短文本（字段大小3）并设为主键；Sname短文本并设必填；Major短文本；Age数字，按业务设置有效性规则，例如 <code>Between 0 And 150</code>。</li><li><strong>创建Course：</strong>Cid短文本主键，Cname短文本必填，Credit数字，有效性规则 <code>&gt;0</code>。</li><li><strong>创建Enrollment：</strong>Sid和Cid为与父表兼容的短文本；同时选择两个字段行，设置联合主键；Grade数字，规则可用 <code>Is Null Or Between 0 And 100</code>，允许未录入。主键中的Sid、Cid不能空。</li><li><strong>建立关系：</strong>在“数据库工具→关系”添加三张表，将Student.Sid拖到Enrollment.Sid，勾选“实施参照完整性”；Course.Cid同理。应看到父表一侧1、选课一侧∞。建立前已有数据必须满足约束。</li><li><strong>输入数据：</strong>先录学生和课程，再录选课；按第四节的统一数据表录入。NULL是空值，成绩未录入时留空，不要键入字符串“NULL”。学号001不要变成数字1。</li><li><strong>创建查询：</strong>在查询设计添加三表，选择Sname、Cname、Grade。在Grade条件行输入 <code>&gt;=90</code>，运行，应得到张三、高等数学、92。切换SQL视图可查看前面的三表连接语句。</li><li><strong>创建窗体：</strong>用窗体向导选择Enrollment作为来源。可用组合框显示姓名或课程名，同时保存实际Sid、Cid，避免凭空输入编号。</li><li><strong>创建报表：</strong>以三表成绩查询为记录源，按学号或学生分组，显示课程与成绩。报表是输出组织方式，原始数据仍在表中。</li><li><strong>检验与备份：</strong>尝试插入学号999的选课、重复(001,C01)、成绩150，应分别被引用、键、业务规则拒绝。保存查询和对象，备份数据库文件。</li></ol>
+<aside class="note"><strong>Access辨析 · 画线、连接与完整性</strong><p>关系窗口中的连线不一定已启用参照完整性，要检查设置。若父键是自动编号，外键常需兼容的长整型；本课编号都使用匹配的短文本。不要随意启用级联删除：删除学生时可能同时删除其全部选课记录。</p></aside>
+<details><summary>Access与其他SQL方言还可能有哪些差异？</summary><p>Access常用TOP限制返回记录，而许多系统用LIMIT或FETCH；Access日期字面量常用#包围；LIKE通配符会受ANSI模式影响，不能一概照搬其他DBMS示例。DDL语法、约束与权限能力也有差异。遇到方言题，应以指定系统为准。</p></details>
+<aside class="exam"><strong>考试重点</strong><p>掌握SELECT-FROM-WHERE-GROUP BY-HAVING-ORDER BY的作用；会写JOIN、IS NULL、聚合和三种数据修改语句；区分表、查询、窗体、报表；会设置主键、联合主键和参照完整性。SQL关键字大小写通常不敏感，字符串是否区分大小写由系统及排序规则等决定。</p></aside><section class="quiz" aria-labelledby="quizTitle7"><h3 id="quizTitle7">第7节 · 互动测试</h3><p class="subtitle">5道单选题，每题1分。提交后查看逐题解析，可修改后重答。</p><form data-quiz="7" id="quiz7"><fieldset><legend>1. 查找未录入成绩的条件是？</legend><label class="option"><input type="radio" name="q7_0" value="0"><span>A. Grade = NULL</span></label><label class="option"><input type="radio" name="q7_0" value="1"><span>B. Grade = 0</span></label><label class="option"><input type="radio" name="q7_0" value="2"><span>C. Grade IS NULL</span></label><label class="option"><input type="radio" name="q7_0" value="3"><span>D. Grade = &#x27;NULL&#x27;</span></label><div class="feedback" id="feedback7_0" hidden></div></fieldset><fieldset><legend>2. COUNT(*)与COUNT(Grade)在含NULL成绩时怎样？</legend><label class="option"><input type="radio" name="q7_1" value="0"><span>A. 必然相等</span></label><label class="option"><input type="radio" name="q7_1" value="1"><span>B. 前者计行，后者忽略NULL</span></label><label class="option"><input type="radio" name="q7_1" value="2"><span>C. 前者忽略NULL，后者计全部行</span></label><label class="option"><input type="radio" name="q7_1" value="3"><span>D. 都等于平均分</span></label><div class="feedback" id="feedback7_1" hidden></div></fieldset><fieldset><legend>3. 哪个子句用于筛选分组后的平均分？</legend><label class="option"><input type="radio" name="q7_2" value="0"><span>A. WHERE AVG(Grade)&gt;=70</span></label><label class="option"><input type="radio" name="q7_2" value="1"><span>B. HAVING AVG(Grade)&gt;=70</span></label><label class="option"><input type="radio" name="q7_2" value="2"><span>C. ORDER AVG(Grade)</span></label><label class="option"><input type="radio" name="q7_2" value="3"><span>D. FROM AVG(Grade)</span></label><div class="feedback" id="feedback7_2" hidden></div></fieldset><fieldset><legend>4. Access中提供方便录入与浏览界面的对象是？</legend><label class="option"><input type="radio" name="q7_3" value="0"><span>A. 窗体</span></label><label class="option"><input type="radio" name="q7_3" value="1"><span>B. 报表</span></label><label class="option"><input type="radio" name="q7_3" value="2"><span>C. 主键</span></label><label class="option"><input type="radio" name="q7_3" value="3"><span>D. 索引</span></label><div class="feedback" id="feedback7_3" hidden></div></fieldset><fieldset><legend>5. UPDATE Enrollment SET Grade=90; 的作用是？</legend><label class="option"><input type="radio" name="q7_4" value="0"><span>A. 只修改第一行</span></label><label class="option"><input type="radio" name="q7_4" value="1"><span>B. 只修改NULL行</span></label><label class="option"><input type="radio" name="q7_4" value="2"><span>C. 将所有记录的Grade改成90</span></label><label class="option"><input type="radio" name="q7_4" value="3"><span>D. 只创建查询而永不改数据</span></label><div class="feedback" id="feedback7_4" hidden></div></fieldset><div class="quiz-tools"><button type="submit">提交并查看解析</button><span class="result" id="result7" role="status"></span></div></form></section><div class="finish"><button type="button" class="secondary complete" data-ch="7">标记本节学完</button><a href="#review">整讲回顾 →</a></div></article><section class="endmatter" id="review"><div class="chapter-kicker">REVIEW / 整讲回顾</div><h2>把知识连成一张网</h2><div class="table-wrap"><table><thead><tr><th scope="col">遇到的问题</th><th scope="col">调动的知识</th></tr></thead><tbody><tr><td>数据保存与共享混乱</td><td>DB、DBMS、DBS；管理发展三阶段</td></tr><tr><td>对象和业务联系不清楚</td><td>概念模型；E-R实体、属性、联系</td></tr><tr><td>数据结构和约束不清楚</td><td>关系模式；主键、外键、三种完整性</td></tr><tr><td>不知道怎样得到结果</td><td>选择、投影、连接及集合运算</td></tr><tr><td>数据重复导致异常</td><td>需求分析、逻辑设计、函数依赖与规范化</td></tr><tr><td>怎样落实应用</td><td>SQL查询与修改；Access表、查询、窗体、报表</td></tr></tbody></table></div>
+<h3>综合练习一 · 设计一个可扩展的选课系统</h3><p>学校新增需求：同一门课程每学期可开设多个教学班，学生允许跨学期重修。原Enrollment(Sid,Cid,Grade)还够用吗？请指出冲突并给出改进方向。</p><details><summary>展开参考答案与设计解释</summary><p>原联合主键(Sid,Cid)阻止同一学生同一课程出现第二条记录，无法区分学期与教学班。可引入Offering(OfferingId,Cid,Term,TeacherId,…)表示一次开课，再用Enrollment(Sid,OfferingId,Grade)记录学生参加哪次开课，以(Sid,OfferingId)为联合主键。Offering.Cid引用Course，Enrollment分别引用Student和Offering。若同一教学班还允许多次考试成绩，需要进一步区分考试或成绩记录。</p><p>这说明键与联系类型由业务规则决定。不能在未分析需求前，只为消除报错而随意换成自动编号并取消其他业务唯一约束。</p></details>
+<h3>综合练习二 · 查询至少选了两门课的学生</h3><p>请输出学生学号、姓名及选课门数，并用本课数据检验结果。</p><details><summary>展开SQL参考答案与预期结果</summary><pre><code>SELECT S.Sid, S.Sname, COUNT(*) AS CourseCount
+FROM Student AS S INNER JOIN Enrollment AS E
+ON S.Sid = E.Sid
+GROUP BY S.Sid, S.Sname
+HAVING COUNT(*) &gt;= 2;</code></pre><p>结果为001、张三、2和003、王五、2。先连接，按学生分组，再用HAVING筛选。按Sid与Sname分组，避免同名学生被错误合并。COUNT(*)统计选课记录，未录入成绩的C03仍是一门已选课程。</p></details>
+<h3>综合练习三 · 检查错误记录</h3><p>现有记录(001,C01,92)。依次尝试插入(001,C01,95)、(999,C01,80)、(002,C02,150)、(002,C02,NULL)，分别如何判断？</p><details><summary>展开逐项解析</summary><ol><li>(001,C01,95)：联合主键整体重复，违反键唯一性。</li><li>(999,C01,80)：不存在999号学生，违反参照完整性。</li><li>(002,C02,150)：成绩超出范围，违反用户定义完整性。</li><li>(002,C02,NULL)：按本课允许成绩未录入的规则合法，前提是键未重复、学生和课程均存在。</li></ol></details>
+<h3>考前自查清单</h3><ul><li>能否不用缩写解释DB、DBMS、DBS，举出冗余和不一致的例子？</li><li>能否画出学生—选修—课程E-R图，并解释成绩为何属于联系？</li><li>能否找出候选码、联合主键、外键，判断三类完整性错误？</li><li>能否手算选择、投影、连接的结果，以及积的行数和列数？</li><li>能否按六阶段解释数据库设计，并识别部分依赖和传递依赖？</li><li>能否独立写出WHERE、JOIN、GROUP BY、HAVING及IS NULL查询？</li><li>能否在Access中建三表、设联合主键、实施参照完整性并生成成绩查询？</li></ul>
+<h3>核对与延伸阅读</h3><p class="subtitle">本讲以原对话的教学框架为基础。SQL与Access相关补充参考以下官方资料；链接需联网，课程正文和功能均可离线使用。资料核对日期：2026年11月10日。</p><ul><li>连接查询：<a href="https://www.postgresql.org/docs/current/tutorial-join.html" target="_blank" rel="noopener">PostgreSQL · Joins Between Tables</a>；<a href="https://support.microsoft.com/en-us/access/inner-join-operation" target="_blank" rel="noopener">Microsoft · Access INNER JOIN</a>。</li><li>分组与事务：<a href="https://www.postgresql.org/docs/current/tutorial-agg.html" target="_blank" rel="noopener">PostgreSQL · Aggregate Functions</a>；<a href="https://www.postgresql.org/docs/current/tutorial-transactions.html" target="_blank" rel="noopener">PostgreSQL · Transactions</a>。</li><li>Access关系与约束：<a href="https://support.microsoft.com/en-us/access/create-edit-or-delete-a-relationship" target="_blank" rel="noopener">Microsoft · Create, edit or delete a relationship</a>；<a href="https://support.microsoft.com/en-us/access/create-or-modify-tables-or-indexes-by-using-a-data-definition-query" target="_blank" rel="noopener">Microsoft · Data-definition queries</a>。</li></ul></section><footer class="footer">大学信息技术 · 第6讲《数据处理与数据库》 / 独立离线互动讲义 · 2026-11-10<br>分享方法：发送本HTML文件，接收者保存后用浏览器打开。成绩仅用于自测，个人记录不会写回HTML文件。</footer></main></div><script>const DATA={"students": [["001", "张三", "计算机", "20"], ["002", "李四", "计算机", "19"], ["003", "王五", "经管", "20"], ["004", "赵六", "外语", "18"]], "courses": [["C01", "高等数学", "4"], ["C02", "大学英语", "2"], ["C03", "数据库基础", "3"]], "enrollments": [["001", "C01", 92], ["001", "C02", 86], ["002", "C01", 88], ["003", "C02", 59], ["003", "C03", null]]};
+const QUIZZES=[[["下列哪一项是数据库管理系统DBMS？", ["学生表中的92分", "学生、课程、选课数据集合", "Access软件", "由人员、数据、软件等构成的整体"], 2, "Access是管理数据库的软件。DB是数据集合，DBS包括更完整的运行环境。"], ["“防止成绩被录入为150分”主要属于什么控制？", ["安全性", "完整性", "文件压缩", "界面美化"], 1, "成绩范围是业务语义约束，属于用户定义完整性；安全性主要管访问权限。"], ["关于数据与信息，哪项正确？", ["所有数字都不可能表达信息", "数据是符号记录，结合语义可表达信息", "数据只包括文字", "信息只能通过数据库产生"], 1, "数据可为多种形式；例如92结合学生、课程和成绩语义，才形成有用信息。"], ["下列哪个描述最接近数据库？", ["一套查询按钮", "管理数据库的软件", "长期、有组织、可共享的相关数据集合", "仅数据库管理员本人"], 2, "数据库的核心是被组织和共享的数据；软件与人员属于其他概念。"], ["不同部门重复保存专业，且更新后互相矛盾，对应什么？", ["冗余与不一致", "实体与属性", "索引与视图", "授权与撤权"], 0, "重复保存是不必要冗余；副本内容矛盾是不一致，二者常有因果联系。"]], [["典型数据管理发展顺序是？", ["文件→人工→数据库", "人工→文件→数据库", "数据库→文件→人工", "人工→数据库→文件"], 1, "课程按人工管理、文件系统、数据库系统三个阶段组织。"], ["物理数据独立性的例子是？", ["删除姓名字段而所有应用必然正常", "增加索引后应用查询含义不变", "改写学生的姓名", "取消所有外键"], 1, "索引属于物理访问结构；调整它而不改变应用的逻辑使用方式，是物理独立性的体现。"], ["文件系统阶段的主要局限之一是？", ["无法在外存保存任何数据", "没有任何文件权限", "跨应用重复数据和程序依赖较突出", "所有数据必然实时一致"], 2, "文件系统可长期保存数据，但应用各自定义数据，容易出现冗余、共享困难和结构依赖。"], ["关于数据库与文件，哪项正确？", ["数据库取消了所有文件", "数据库可以建立在底层文件与存储之上", "有文件就是完整DBS", "数据库与存储无关"], 1, "DBMS在底层存储之上提供结构、语义和统一管理。"], ["层次、网状、关系模型属于哪种分类？", ["人工管理的三个步骤", "数据模型类型", "三种完整性", "三级模式结构"], 1, "数据模型类型与人工—文件—数据库的管理发展阶段是不同分类轴。"]], [["E-R图主要用于哪个层次？", ["概念模型", "物理模型", "机器指令", "备份文件"], 0, "E-R图描述实体、属性与联系，主要服务概念设计。"], ["教师可指导多名学生，每名学生只有一位导师，是？", ["1:1", "1:n", "m:n", "不确定，完全没有规则"], 1, "从教师指向学生是一对多；联系类型必须结合给定业务约束。"], ["为什么选课的成绩是联系属性？", ["成绩只取决于学生姓名", "成绩只取决于课程", "成绩由具体学生与课程的组合确定", "所有学生成绩都相同"], 2, "同一个学生不同课程可有不同成绩，同一课程不同学生也可有不同成绩。"], ["为成绩查询增加索引主要属于？", ["概念设计", "需求调查", "物理设计", "确定实体名称"], 2, "索引属于存储与访问路径层面的设计。"], ["“概念、逻辑、物理模型”与“外模式、模式、内模式”的关系是？", ["完全相同的一组术语", "前者为设计抽象层次，后者为系统三级模式结构", "都仅指三张表", "前者仅用于绘图软件"], 1, "二者有关联，但关注角度不同；不能不看题意就一一等同。"]], [["关系中的一行与一列分别称为？", ["属性、元组", "域、主码", "元组、属性", "主码、域"], 2, "一行为元组，一列对应属性；域规定属性的允许取值。"], ["候选码必须满足什么？", ["只有唯一性", "唯一性与最小性", "必须只有一个属性", "必须是姓名"], 1, "最小性指删除任何一个组成属性后都无法保证唯一，不是简单比较属性个数最少。"], ["Enrollment以(Sid,Cid)为主键，关于Sid正确的是？", ["在选课表中必须单独唯一", "既是联合主键组成部分，也可以是外键", "不能重复且必须是数字", "只能是普通属性"], 1, "Sid可跨课程重复；(Sid,Cid)整体唯一，且Sid引用Student。"], ["插入学号999的选课，而Student无999，违反？", ["参照完整性", "仅用户定义完整性", "仅排序规则", "没有任何约束"], 0, "外键引用了不存在的父表键值。"], ["NULL成绩与0分的区别是？", ["完全相同", "NULL表示暂缺等，0是已确定数值", "NULL一定是不及格", "0表示尚未录入"], 1, "NULL并非0或空字符串；本课表示成绩未录入。"]], [["πMajor(Student)在本课统一数据上有几行？", ["4行", "3行", "2行", "1行"], 1, "投影去重，四个学生只有计算机、经管、外语三个不同专业。"], ["R={001,002}，S={002,003}，R−S等于？", ["{001}", "{003}", "{002}", "{001,002,003}"], 0, "差保留在左边而不在右边的元组，不能颠倒。"], ["4行4列的Student与3行3列的Course作笛卡尔积，结果是？", ["7行7列", "12行12列", "12行7列", "7行12列"], 2, "行数4×3=12，属性数4+3=7。"], ["查询“计算机专业学生的姓名”，核心操作是？", ["只做并", "先选择再投影", "先差再交", "只做积"], 1, "先按Major条件筛行，再取Sname列；严格投影会去重。"], ["Student与Enrollment按Sid内连接，未选课的赵六会怎样？", ["仍有一条带NULL的记录", "不会出现在结果中", "产生每门课的一条记录", "被从Student永久删除"], 1, "内连接只保留匹配；要保留未匹配学生可用左外连接，查询不会因此删除原表数据。"]], [["数据库设计中，确定用户数据需求属于？", ["需求分析", "物理设计", "运行维护", "压缩备份"], 0, "需求分析明确数据、功能和业务约束，是后续设计依据。"], ["学生与课程m:n联系通常转换为？", ["只建一张课程表", "在学生单元格中存逗号分隔的所有课程", "学生表、课程表及选课联系表", "删除所有联系属性"], 2, "联系表保存两端键及成绩等联系属性，将多对多落实为两个一对多。"], ["联合键(Sid,Cid)的大表中，姓名只依赖Sid，主要说明？", ["存在部分依赖，需考虑2NF", "完全没有冗余", "一定满足全部范式", "只需修改字体"], 0, "姓名依赖联合候选码的真子集Sid，是部分函数依赖。"], ["Sid→DeptId，DeptId→DeptName所引发的冗余，入门时主要用什么解释？", ["笛卡尔积", "传递依赖与3NF", "安全性", "并相容"], 1, "系名可经系号传递依赖于学号，宜拆出院系关系。"], ["加入重修与学期后，原主键(Sid,Cid)是否必然仍足够？", ["必然足够", "应重新分析业务键", "应删除Sid", "直接使用姓名即可"], 1, "同一学生同一课程可有多次记录，应引入学期、开课编号或其他标识。"]], [["查找未录入成绩的条件是？", ["Grade = NULL", "Grade = 0", "Grade IS NULL", "Grade = 'NULL'"], 2, "NULL判断用IS NULL；比较运算= NULL不能当成空值测试。"], ["COUNT(*)与COUNT(Grade)在含NULL成绩时怎样？", ["必然相等", "前者计行，后者忽略NULL", "前者忽略NULL，后者计全部行", "都等于平均分"], 1, "C03一条未评分记录：COUNT(*)=1，COUNT(Grade)=0。"], ["哪个子句用于筛选分组后的平均分？", ["WHERE AVG(Grade)>=70", "HAVING AVG(Grade)>=70", "ORDER AVG(Grade)", "FROM AVG(Grade)"], 1, "HAVING筛分组，WHERE筛分组前的行。"], ["Access中提供方便录入与浏览界面的对象是？", ["窗体", "报表", "主键", "索引"], 0, "窗体服务交互输入；报表服务有组织的展示、输出与打印。"], ["UPDATE Enrollment SET Grade=90; 的作用是？", ["只修改第一行", "只修改NULL行", "将所有记录的Grade改成90", "只创建查询而永不改数据"], 2, "省略WHERE会作用于全部行，真实执行前应确认范围并做好相应备份或事务保护。"]]];
+
+'use strict';
+const $=id=>document.getElementById(id);
+const KEY='university-it-lesson6-v1';
+let state={answers:{},submitted:{},done:[]},storageOK=true;
+function loadState(){try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&typeof s==='object'){
+for(let c=1;c<=7;c++){for(let j=0;j<5;j++){const k=`q${c}_${j}`,v=s.answers?.[k];if(Number.isInteger(v)&&v>=0&&v<4)state.answers[k]=v;}if(s.submitted?.[c]===true)state.submitted[c]=true;}
+state.done=Array.isArray(s.done)?[...new Set(s.done.filter(n=>Number.isInteger(n)&&n>=1&&n<=7))]:[];
+}}catch(e){storageOK=false;}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){storageOK=false;}if(!storageOK)$('saveStatus').textContent='浏览器未提供持久存储；本次会话可正常评分，关闭后记录可能丢失。';}
+function chapterScore(c){return QUIZZES[c-1].reduce((sum,q,j)=>sum+(state.answers[`q${c}_${j}`]===q[2]?1:0),0);}
+function update(){
+$('progressText').textContent=`已学完 ${state.done.length} / 7 节`;$('progress').value=state.done.length;
+let total=0,n=0;for(let c=1;c<=7;c++){if(state.submitted[c]){n++;total+=chapterScore(c);}const done=state.done.includes(c);$('navState'+c).textContent=done?'✓':'';const b=document.querySelector(`.complete[data-ch="${c}"]`);b.textContent=done?'已学完 ✓ · 点击取消':'标记本节学完';b.setAttribute('aria-pressed',String(done));}
+$('totalScore').textContent=total;$('answeredText').textContent=`已提交 ${n} / 7 节测试`;
+}
+function grade(c,persist=true){let unanswered=0;
+QUIZZES[c-1].forEach((q,j)=>{const val=state.answers[`q${c}_${j}`],ok=val===q[2],el=$(`feedback${c}_${j}`);if(val===undefined)unanswered++;
+el.hidden=false;el.classList.toggle('wrong',!ok);el.replaceChildren();const label=document.createElement('strong');label.textContent=(val===undefined?'未作答':ok?'回答正确':'回答错误')+` · 正确答案：${String.fromCharCode(65+q[2])}`;const text=document.createElement('span');text.textContent=q[3];el.append(label,text);});
+state.submitted[c]=true;$('result'+c).textContent=`本节 ${chapterScore(c)} / 5 分`+(unanswered?`（${unanswered}题未作答，按0分计）`:'');update();if(persist)save();}
+function clearResult(c){delete state.submitted[c];for(let j=0;j<5;j++)$(`feedback${c}_${j}`).hidden=true;$('result'+c).textContent='选项已修改，请重新提交。';update();save();}
+loadState();
+document.querySelectorAll('form[data-quiz]').forEach(f=>{const c=+f.dataset.quiz;
+f.addEventListener('submit',e=>{e.preventDefault();grade(c);});
+f.addEventListener('change',e=>{if(e.target.matches('input[type=radio]')){state.answers[e.target.name]=+e.target.value;clearResult(c);}});
+f.querySelectorAll('input').forEach(r=>{r.checked=state.answers[r.name]===+r.value;});
+if(state.submitted[c])grade(c,false);
+});
+document.querySelectorAll('.complete').forEach(b=>b.addEventListener('click',()=>{const c=+b.dataset.ch;state.done=state.done.includes(c)?state.done.filter(x=>x!==c):[...state.done,c];update();save();}));
+$('reset').addEventListener('click',()=>{if(!confirm('重置全部章节完成标记和答题记录？'))return;state={answers:{},submitted:{},done:[]};document.querySelectorAll('form[data-quiz]').forEach(f=>f.reset());document.querySelectorAll('.feedback').forEach(e=>e.hidden=true);document.querySelectorAll('.result').forEach(e=>e.textContent='');update();save();});
+$('print').addEventListener('click',()=>window.print());
+function tableHTML(headers,rows,caption='实验结果'){const esc=v=>String(v===null?'NULL':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));return '<div class="table-wrap"><table><caption>'+esc(caption)+'</caption><thead><tr>'+headers.map(v=>'<th scope="col">'+esc(v)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';}
+function relational(op,age=20){const S=DATA.students,C=DATA.courses,E=DATA.enrollments;
+switch(op){
+case 'select':return {headers:['学号','姓名','专业','年龄'],rows:S.filter(s=>+s[3]>=age),text:`σ 年龄≥${age}(Student)：仅筛行，四个属性不变。`};
+case 'project':return {headers:['专业'],rows:[...new Set(S.map(s=>s[2]))].map(x=>[x]),text:'π 专业(Student)：四行投影为三个不同专业，重复的计算机被合并。'};
+case 'join':return {headers:['学号','姓名','课程号','成绩'],rows:S.flatMap(s=>E.filter(e=>e[0]===s[0]).map(e=>[s[0],s[1],e[1],e[2]])),text:'Student ⋈ Sid相等 Enrollment：张三和王五各有两行；没有选课的赵六不出现。'};
+case 'product':return {headers:['学号','姓名','专业','年龄','课程号','课程名','学分'],rows:S.flatMap(s=>C.map(c=>[...s,...c])),text:'Student × Course 共4×3=12行、4+3=7个属性。这些组合不代表真实选课；窄屏可在表格内横向滚动。'};
+case 'union':return {headers:['学号'],rows:[...new Set(['001','002','002','003'])].map(x=>[x]),text:'数学社R={001,002}，英语社S={002,003}。R∪S：属于任一个社团，去掉重复002。'};
+case 'intersect':return {headers:['学号'],rows:['001','002'].filter(x=>['002','003'].includes(x)).map(x=>[x]),text:'R∩S：同时属于两个社团。'};
+case 'difference':return {headers:['学号'],rows:['001','002'].filter(x=>!['002','003'].includes(x)).map(x=>[x]),text:'R−S：属于数学社而不属于英语社。反过来S−R得到003。'};
+}}
+function renderOp(){const op=$('op').value,age=+$('age').value,r=relational(op,age);$('ageControl').hidden=op!=='select';$('ageValue').textContent=age;$('opExplain').textContent=r.text+` 结果：${r.rows.length}行。`;$('opResult').innerHTML=tableHTML(r.headers,r.rows,`${r.rows.length}行结果`);}
+$('op').addEventListener('change',renderOp);$('age').addEventListener('input',renderOp);
+const SQL={
+filter:"SELECT Sid, Sname, Major, Age\nFROM Student\nWHERE Major = '计算机';",
+distinct:'SELECT DISTINCT Major FROM Student;',
+join:'SELECT S.Sname, C.Cname, E.Grade\nFROM (Student AS S INNER JOIN Enrollment AS E\n ON S.Sid = E.Sid)\nINNER JOIN Course AS C ON E.Cid = C.Cid;',
+group:'SELECT Cid, COUNT(*) AS SelectedCount,\n COUNT(Grade) AS GradedCount, AVG(Grade) AS AvgGrade\nFROM Enrollment\nGROUP BY Cid;',
+null:'SELECT Sid, Cid, Grade\nFROM Enrollment\nWHERE Grade IS NULL;',
+left:'SELECT S.Sid, S.Sname, E.Cid, E.Grade\nFROM Student AS S LEFT JOIN Enrollment AS E\nON S.Sid = E.Sid;'
+};
+function sqlResult(p){const S=DATA.students,C=DATA.courses,E=DATA.enrollments;
+if(p==='filter')return {headers:['Sid','Sname','Major','Age'],rows:S.filter(s=>s[2]==='计算机')};
+if(p==='distinct')return relational('project');
+if(p==='join')return {headers:['Sname','Cname','Grade'],rows:E.map(e=>[S.find(s=>s[0]===e[0])[1],C.find(c=>c[0]===e[1])[1],e[2]])};
+if(p==='group')return {headers:['Cid','SelectedCount','GradedCount','AvgGrade'],rows:[...new Set(E.map(e=>e[1]))].map(cid=>{const a=E.filter(e=>e[1]===cid),g=a.filter(e=>e[2]!==null).map(e=>+e[2]);return [cid,a.length,g.length,g.length?g.reduce((a,b)=>a+b,0)/g.length:null];})};
+if(p==='null')return {headers:['Sid','Cid','Grade'],rows:E.filter(e=>e[2]===null)};
+if(p==='left')return {headers:['Sid','Sname','Cid','Grade'],rows:S.flatMap(s=>{const e=E.filter(e=>e[0]===s[0]);return e.length?e.map(e=>[s[0],s[1],e[1],e[2]]):[[s[0],s[1],null,null]];})};
+}
+function chooseSQL(){$('sqlCode').textContent=SQL[$('sqlPreset').value];$('sqlResult').replaceChildren();$('sqlStatus').textContent='点击运行，查看这个预设查询的结果。';}
+$('sqlPreset').addEventListener('change',chooseSQL);$('runSql').addEventListener('click',()=>{const r=sqlResult($('sqlPreset').value);$('sqlResult').innerHTML=tableHTML(r.headers,r.rows,'预设SQL查询结果');$('sqlStatus').textContent=`运行完成：${r.rows.length}行。仅演示查询，未修改基准数据。`;});
+let ticking=false;function activeNav(){let current=1;for(let c=1;c<=7;c++)if($('ch'+c).getBoundingClientRect().top<150)current=c;document.querySelectorAll('[data-nav]').forEach(a=>{const active=+a.dataset.nav===current;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});ticking=false;}
+window.addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(activeNav);}},{passive:true});
+update();save();renderOp();chooseSQL();activeNav();
+</script></body></html>

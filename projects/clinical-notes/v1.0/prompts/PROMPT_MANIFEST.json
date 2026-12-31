@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "core": [
+    "core/clinical_core_v1.md"
+  ],
+  "core_sha256": {
+    "core/clinical_core_v1.md": "68c0ccd3d7eec1bebb415072069f059ae9de1721377adc56501102934f199b34"
+  },
+  "active_extensions": [],
+  "policy": {
+    "default_core_only": true,
+    "extensions_require_explicit_selection": true,
+    "extension_must_not_change_output_schema": true
+  }
+}

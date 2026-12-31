@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "retrieved_at": "2026-11-24",
+  "sources": [
+    {
+      "id": "TCM-CACM-52",
+      "title": "52个中西医结合诊疗方案",
+      "issuer": "中国中西医结合学会、中华中医药学会、中华医学会",
+      "published_at": "2023-05-31",
+      "version": "2023-05-31发布版",
+      "url": "https://www.cacm.org.cn/2023/05/31/23420/",
+      "secondary_url": "https://tcm.hunan.gov.cn/tcm/xxgk/tzgg/202406/t20240606_33321554.html",
+      "rights_status": "public_reference_only",
+      "rights_note": "官网公告公开并称供借鉴使用；未发现统一开放再分发许可证。本包只保留目录元数据及短结构化摘要，不打包原PDF全文。",
+      "active_in_engine": "catalog_only"
+    },
+    {
+      "id": "TCM-CACM-ASTHMA",
+      "title": "支气管哮喘中西医结合诊疗指南",
+      "issuer": "中国中西医结合学会、中华中医药学会、中华医学会",
+      "published_at": "2023-05-31",
+      "version": "2023-05-31发布版",
+      "url": "https://shangia.oss-cn-beijing.aliyuncs.com/p/cacm/uploads/2023/06/支气管哮喘中西医结合诊疗指南.pdf",
+      "announcement_url": "https://www.cacm.org.cn/2023/05/31/23420/",
+      "sha256": "d4e263cd9ad76a5ab1c90e72b2cc6a67fc3bb2add053ba1f6a1323cb9bbe321c",
+      "rights_status": "public_reference_only",
+      "rights_note": "仅本地抽取短条目与页码依据；原PDF不随算法包分发。"
+    },
+    {
+      "id": "TCM-CACM-TB",
+      "title": "耐药肺结核中西医结合诊疗指南",
+      "issuer": "中国中西医结合学会、中华中医药学会、中华医学会",
+      "published_at": "2023-05-31",
+      "version": "2023-05-31发布版",
+      "url": "https://shangia.oss-cn-beijing.aliyuncs.com/p/cacm/uploads/2023/06/耐药肺结核中西医结合诊疗指南.pdf",
+      "announcement_url": "https://www.cacm.org.cn/2023/05/31/23420/",
+      "sha256": "aec6104c19ab951ff83895fa2d1f8e35374feece34feba1877b9a5d468f65bb6",
+      "rights_status": "public_reference_only",
+      "rights_note": "仅本地抽取短条目与页码依据；原PDF不随算法包分发。"
+    },
+    {
+      "id": "TCM-CACM-PCI",
+      "title": "心绞痛（冠状动脉血运重建术后）中西医结合诊疗指南",
+      "issuer": "中国中西医结合学会、中华中医药学会、中华医学会",
+      "published_at": "2023-05-31",
+      "version": "2023-05-31发布版",
+      "url": "https://shangia.oss-cn-beijing.aliyuncs.com/p/cacm/uploads/2023/06/心绞痛（冠状动脉血运重建术后）中西医结合诊疗指南.pdf",
+      "announcement_url": "https://www.cacm.org.cn/2023/05/31/23420/",
+      "sha256": "86386590287d5afb44e31682667fd4e8a7ce6cd4c27e97d09470e2323ecb96f7",
+      "rights_status": "public_reference_only",
+      "rights_note": "仅本地抽取短条目与页码依据；原PDF不随算法包分发。"
+    },
+    {
+      "id": "TCM-CACM-AG",
+      "title": "萎缩性胃炎癌前病变中西医结合诊疗指南",
+      "issuer": "中国中西医结合学会、中华中医药学会、中华医学会",
+      "published_at": "2023-05-31",
+      "version": "2023-05-31发布版",
+      "url": "https://shangia.oss-cn-beijing.aliyuncs.com/p/cacm/uploads/2023/06/萎缩性胃炎胃癌前病变中西医结合诊疗指南.pdf",
+      "announcement_url": "https://www.cacm.org.cn/2023/05/31/23420/",
+      "sha256": "4d33e89744fb7c8011fa66214d345c21786428da47495fd6bffbdfce7b92bd84",
+      "rights_status": "public_reference_only",
+      "rights_note": "仅本地抽取短条目与页码依据；原PDF不随算法包分发。"
+    },
+    {
+      "id": "TCM-CACM-STROKE",
+      "title": "脑梗死中西医结合诊疗指南",
+      "issuer": "中国中西医结合学会、中华中医药学会、中华医学会",
+      "published_at": "2023-05-31",
+      "version": "2023-05-31发布版",
+      "url": "https://shangia.oss-cn-beijing.aliyuncs.com/p/cacm/uploads/2023/06/脑梗死中西医结合诊疗指南-1.pdf",
+      "announcement_url": "https://www.cacm.org.cn/2023/05/31/23420/",
+      "sha256": "b5118e9a540b022b81d5e6ec6c9c3af334ca9dfc03baf20ce7c9f3d71f0e1761",
+      "rights_status": "public_reference_only",
+      "rights_note": "仅本地抽取短条目与页码依据；原PDF不随算法包分发。"
+    },
+    {
+      "id": "TCM-NHC-2024",
+      "title": "综合医院中医药工作指南（2024版）",
+      "issuer": "国家卫生健康委办公厅、国家中医药局综合司、中央军委后勤保障部卫生局",
+      "published_at": "2024-09-02",
+      "document_number": "国卫办医政函〔2024〕321号",
+      "version": "2024版",
+      "url": "https://www.nhc.gov.cn/yzygj/c100068/202409/67ab78c0d8a4466fb8611fd4b0ab23c8.shtml",
+      "mirror_url": "https://wjw.nmg.gov.cn/zzb/wjtz/202410/P020241011554033623700.pdf",
+      "sha256": "90d023dbdb768b15df41d2593eeb96c65d56df53b7e6fbb5e1343be32c38cf8c",
+      "rights_status": "public_official_document",
+      "rights_note": "公开行政文件；算法包只保留短结构化摘要，不分发完整附件。"
+    },
+    {
+      "id": "TCM-WHO-ACU",
+      "title": "WHO benchmarks for the practice of acupuncture",
+      "issuer": "World Health Organization",
+      "published_at": "2020-12-31",
+      "version": "2020 edition, ISBN 9789240016880",
+      "url": "https://www.who.int/publications/i/item/978-92-4-001688-0",
+      "iris_url": "https://iris.who.int/handle/10665/340838",
+      "sha256": "bb9ff5c0100ab31b2ce66f2e98082dd9dc8bf2eca9f2515c64a346c6fb420f47",
+      "rights_status": "CC-BY-NC-SA-3.0-IGO",
+      "rights_note": "仅非商业使用，需署名、相同方式共享；不暗示WHO认可本项目。"
+    },
+    {
+      "id": "TCM-WHO-CPLBP",
+      "title": "WHO guideline for non-surgical management of chronic primary low back pain in adults",
+      "issuer": "World Health Organization",
+      "published_at": "2023",
+      "version": "2023 edition",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK599210/table/fm-ch2.tab1/",
+      "iris_url": "https://iris.who.int/handle/10665/374726",
+      "rights_status": "CC-BY-NC-SA-3.0-IGO",
+      "rights_note": "结构化条目只使用推荐类别、方向和证据确定性；不复制整表。"
+    }
+  ]
+}

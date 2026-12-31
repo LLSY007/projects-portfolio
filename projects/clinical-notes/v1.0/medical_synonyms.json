@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "version": "2026-11-24-v1.0",
+  "groups": [
+    {"canonical": "发热", "aliases": ["高热", "体温升高", "发烧"]},
+    {"canonical": "咳嗽", "aliases": ["咳", "干咳", "阵咳"]},
+    {"canonical": "咳痰", "aliases": ["痰多", "黄痰", "白痰", "痰中带血"]},
+    {"canonical": "呼吸困难", "aliases": ["气促", "憋气", "气喘", "气短", "喘鸣"]},
+    {"canonical": "胸痛", "aliases": ["心前区痛", "心前区不适", "胸口痛", "胸口疼", "胸口剧痛"]},
+    {"canonical": "心悸", "aliases": ["心慌", "心跳快", "心动过速"]},
+    {"canonical": "肺结核", "aliases": ["肺痨", "结核病", "结核"]},
+    {"canonical": "冠心病血运重建", "aliases": ["PCI", "支架术", "支架术后", "放支架", "放了支架", "放了支架后", "CABG", "搭桥术", "冠状动脉旁路移植"]},
+    {"canonical": "脑梗死", "aliases": ["脑梗", "缺血性卒中", "缺血性中风"]},
+    {"canonical": "短暂性脑缺血发作", "aliases": ["TIA", "小中风"]},
+    {"canonical": "萎缩性胃炎", "aliases": ["慢性萎缩性胃炎", "胃黏膜萎缩"]},
+    {"canonical": "胃癌前病变", "aliases": ["癌前病变", "肠化生", "异型增生", "不典型增生", "上皮内瘤变"]},
+    {"canonical": "肾功能", "aliases": ["肌酐", "eGFR", "肾小球滤过率"]},
+    {"canonical": "肝功能", "aliases": ["转氨酶", "ALT", "AST", "胆红素"]},
+    {"canonical": "抗栓治疗", "aliases": ["抗凝", "抗血小板", "华法林", "利伐沙班", "阿司匹林", "氯吡格雷"]},
+    {"canonical": "妊娠", "aliases": ["怀孕", "孕妇", "孕期"]},
+    {"canonical": "慢性", "aliases": ["长期", "持续"]},
+    {"canonical": "腰痛", "aliases": ["下腰痛", "腰部疼痛", "下腰部疼痛"]},
+    {"canonical": "针刺", "aliases": ["扎针", "针灸", "针刺疗法"]}
+  ]
+}
