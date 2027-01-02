@@ -1,0 +1,34 @@
+name: M10 Scope View Tests
+
+on:
+  push:
+    branches:
+      - feature/m10-scope-view-0.1.0
+    paths:
+      - "projects/personal-ai-system/scoped-context/**"
+      - ".github/workflows/m10-scope-view.yml"
+  pull_request:
+    paths:
+      - "projects/personal-ai-system/scoped-context/**"
+      - ".github/workflows/m10-scope-view.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: ${{ matrix.os }} (Python ${{ matrix.python-version }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-latest]
+        python-version: ["3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run scoped-context tests
+        working-directory: projects/personal-ai-system/scoped-context
+        run: python -B tests.py

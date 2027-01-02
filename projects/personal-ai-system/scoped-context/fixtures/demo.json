@@ -1,0 +1,100 @@
+{
+  "schema": "context-snapshot/1",
+  "records": [
+    {
+      "id": "guide",
+      "key": "format",
+      "layer": "L0",
+      "scope": [],
+      "state": "approved",
+      "source_id": "demo-guide",
+      "excerpt": "例：用两句话说明样本。",
+      "excerpt_sha256": "323bbaef56ae6dc96da9571ec7fab319f1594b1487903b3faa57b0def50feafc"
+    },
+    {
+      "id": "field-note",
+      "key": "domain",
+      "layer": "L1",
+      "scope": [
+        "field"
+      ],
+      "state": "approved",
+      "source_id": "demo-field-note",
+      "excerpt": "模拟田野观察",
+      "excerpt_sha256": "e58c3c97249c7d04cf9fb5a0756a814f705b247750bdaca4d1811ab928b807dd"
+    },
+    {
+      "id": "milestone-note",
+      "key": "milestone",
+      "layer": "L2",
+      "scope": [
+        "field",
+        "atlas"
+      ],
+      "state": "approved",
+      "source_id": "demo-milestone-note",
+      "excerpt": "先核对地图图例",
+      "excerpt_sha256": "7d40c9c123ccb4930ee008ef21f38aa78a3455e0045aef98dece428c5e58d433"
+    },
+    {
+      "id": "handoff-note",
+      "key": "handoff",
+      "layer": "L3",
+      "scope": [
+        "field",
+        "atlas",
+        "review"
+      ],
+      "state": "approved",
+      "source_id": "demo-handoff-note",
+      "excerpt": "先交索引后交图",
+      "excerpt_sha256": "1b7cf2f5026c066e35c699c3261c1fef2bc089c79468b7f9b14fdd775f6d89d1"
+    },
+    {
+      "id": "pending",
+      "key": "unapproved",
+      "layer": "L0",
+      "scope": [],
+      "state": "candidate",
+      "source_id": "demo-pending",
+      "excerpt": "DO-NOT-SURFACE: pending",
+      "excerpt_sha256": "00dfe530c0a1248a2b70f99835e35ab072dddae9407b509824bfd10c527f3b7f"
+    },
+    {
+      "id": "dead",
+      "key": "deadline",
+      "layer": "L1",
+      "scope": [
+        "field"
+      ],
+      "state": "unknown",
+      "source_id": "demo-dead",
+      "excerpt": "DO-NOT-SURFACE: unknown",
+      "excerpt_sha256": "1d7c7eb520b24706acab68508d9cb04ccf684439cfe43ca8940192db83621179"
+    },
+    {
+      "id": "unclear",
+      "key": "winner",
+      "layer": "L1",
+      "scope": [
+        "field"
+      ],
+      "state": "conflict",
+      "source_id": "demo-unclear",
+      "excerpt": "DO-NOT-SURFACE: conflict",
+      "excerpt_sha256": "484b2f15a29b58da3c912c90b5bd814349cb2ebc11a8e04e4e02d423daf7e89d"
+    },
+    {
+      "id": "retired",
+      "key": "closed",
+      "layer": "L1",
+      "scope": [
+        "field"
+      ],
+      "state": "revoked",
+      "source_id": "demo-retired",
+      "excerpt": "DO-NOT-SURFACE: revoked",
+      "excerpt_sha256": "2ba1a02685149824480af87f86a14f6c12a3692d36647a9655fdb244d2705d55"
+    }
+  ]
+}
